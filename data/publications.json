@@ -1,0 +1,1579 @@
+[
+ {
+  "key": "Canonero:2026ndq",
+  "cat": "report",
+  "title": "Summary of Aspen discussions on perturbative uncertainties beyond 7-point variations",
+  "authors": [
+   "Enzo Canonero et al. (11 authors)"
+  ],
+  "n_authors": 11,
+  "date": "2026-10-18",
+  "year": 2026,
+  "journal": "",
+  "arxiv": "2610.25091",
+  "doi": null,
+  "inspire": 3216281
+ },
+ {
+  "key": "DelPio:2026cld",
+  "cat": "paper",
+  "title": "Top-Quark Mass Scheme Uncertainties in Higgs Boson Pair Production via Gluon Fusion",
+  "authors": [
+   "Clara Del Pio",
+   "Sebastian Jaśkiewicz",
+   "Rebecca von Kuk",
+   "Robert Szafron"
+  ],
+  "n_authors": 4,
+  "date": "2026-10-14",
+  "year": 2026,
+  "journal": "",
+  "arxiv": "2610.20551",
+  "doi": null,
+  "inspire": 3215229
+ },
+ {
+  "key": "Abreu:2026vuh",
+  "cat": "paper",
+  "title": "Third-Order Logarithmic Resummation for Jet-Vetoed Higgs Production",
+  "authors": [
+   "Samuel Abreu",
+   "Jonathan R. Gaunt",
+   "Pier Francesco Monni",
+   "Luca Rottoli",
+   "Robert Szafron"
+  ],
+  "n_authors": 5,
+  "date": "2026-10-02",
+  "year": 2026,
+  "journal": "",
+  "arxiv": "2610.03687",
+  "doi": null,
+  "inspire": 3211110
+ },
+ {
+  "key": "Abreu:2026oxj",
+  "cat": "paper",
+  "title": "Three-loop rapidity anomalous dimension for jet-veto cross sections",
+  "authors": [
+   "Samuel Abreu",
+   "Jonathan R. Gaunt",
+   "Pier Francesco Monni",
+   "Luca Rottoli",
+   "Robert Szafron"
+  ],
+  "n_authors": 5,
+  "date": "2026-10-02",
+  "year": 2026,
+  "journal": "",
+  "arxiv": "2610.03472",
+  "doi": null,
+  "inspire": 3211155
+ },
+ {
+  "key": "Athanasakos:2026cap",
+  "cat": "paper",
+  "title": "Full-event anomaly detection for new physics searches at the Electron-Ion Collider",
+  "authors": [
+   "Dimitrios Athanasakos",
+   "Sebastian Grieninger",
+   "Hongkai Liu",
+   "Tymothy Mangan",
+   "Felix Ringer",
+   "Robert Szafron"
+  ],
+  "n_authors": 6,
+  "date": "2026-09-28",
+  "year": 2026,
+  "journal": "",
+  "arxiv": "2610.00308",
+  "doi": null,
+  "inspire": 3210419
+ },
+ {
+  "key": "H:2026ksi",
+  "cat": "report",
+  "title": "Higgs Boson Pair Production via Gluon Fusion: Higher-Order Corrections and Theoretical Uncertainties",
+  "authors": [
+   "Ajjath A. H et al. (54 authors)"
+  ],
+  "n_authors": 54,
+  "date": "2026-09-04",
+  "year": 2026,
+  "journal": "",
+  "arxiv": "2609.04868",
+  "doi": null,
+  "inspire": 3200254
+ },
+ {
+  "key": "Beneke:2026miy",
+  "cat": "paper",
+  "title": "Next-to-leading power endpoint DIS and PDF factorization",
+  "authors": [
+   "M. Beneke",
+   "M. Schnubel",
+   "Robert Szafron"
+  ],
+  "n_authors": 3,
+  "date": "2026-08-26",
+  "year": 2026,
+  "journal": "",
+  "arxiv": "2608.25502",
+  "doi": null,
+  "inspire": 3196336
+ },
+ {
+  "key": "Fraser:2026ngs",
+  "cat": "paper",
+  "title": "Higgs Couplings at a Future Wakefield Collider",
+  "authors": [
+   "Katherine Fraser",
+   "Simon Knapen",
+   "Kevin Langhoff",
+   "Robert Szafron"
+  ],
+  "n_authors": 4,
+  "date": "2026-07-21",
+  "year": 2026,
+  "journal": "",
+  "arxiv": "2607.19463",
+  "doi": null,
+  "inspire": 3182550
+ },
+ {
+  "key": "Schnubel:2026gee",
+  "cat": "paper",
+  "title": "The fate of ultra-collinear modes in on-shell massive Sudakov form factors",
+  "authors": [
+   "Marvin Schnubel",
+   "Jakob Schoenleber",
+   "Robert Szafron"
+  ],
+  "n_authors": 3,
+  "date": "2026-04-03",
+  "year": 2026,
+  "journal": "JHEP 09 (2026) 221",
+  "arxiv": "2604.02859",
+  "doi": "10.1007/JHEP09(2026)221",
+  "inspire": 3139166
+ },
+ {
+  "key": "Fontes:2025xbt",
+  "cat": "paper",
+  "title": "QED corrections to bound-muon decays from an effective-field-theory framework",
+  "authors": [
+   "Duarte Fontes",
+   "Robert Szafron"
+  ],
+  "n_authors": 2,
+  "date": "2025-10-30",
+  "year": 2025,
+  "journal": "",
+  "arxiv": "2510.26698",
+  "doi": null,
+  "inspire": 3075246
+ },
+ {
+  "key": "Schnubel:2025ejl",
+  "cat": "paper",
+  "title": "Electron and photon structure functions at two loops",
+  "authors": [
+   "Marvin Schnubel",
+   "Robert Szafron"
+  ],
+  "n_authors": 2,
+  "date": "2025-09-11",
+  "year": 2025,
+  "journal": "JHEP 12 (2025) 167",
+  "arxiv": "2509.09618",
+  "doi": "10.1007/JHEP12(2025)167",
+  "inspire": 2969022
+ },
+ {
+  "key": "Fontes:2025mps",
+  "cat": "paper",
+  "title": "EFT approach to the endpoint of muon decay-in-orbit",
+  "authors": [
+   "Duarte Fontes",
+   "Robert Szafron"
+  ],
+  "n_authors": 2,
+  "date": "2025-06-28",
+  "year": 2025,
+  "journal": "JHEP 11 (2025) 166",
+  "arxiv": "2506.23021",
+  "doi": "10.1007/JHEP11(2025)166",
+  "inspire": 2940274
+ },
+ {
+  "key": "FCC:2025lpp",
+  "cat": "report",
+  "title": "Future Circular Collider Feasibility Study Report: Volume 1, Physics, Experiments, Detectors",
+  "authors": [
+   "FCC Collaboration (1474 authors)"
+  ],
+  "n_authors": 1474,
+  "date": "2025-04-25",
+  "year": 2025,
+  "journal": "Eur. Phys. J. C 85 (2025) 1468",
+  "arxiv": "2505.00272",
+  "doi": "10.1140/epjc/s10052-025-15077-x",
+  "inspire": 2917350
+ },
+ {
+  "key": "FCC:2025uan",
+  "cat": "report",
+  "title": "Future Circular Collider Feasibility Study Report: Volume 2, Accelerators, Technical Infrastructure and Safety",
+  "authors": [
+   "FCC Collaboration (1474 authors)"
+  ],
+  "n_authors": 1474,
+  "date": "2025-04-25",
+  "year": 2025,
+  "journal": "Eur. Phys. J. ST 234 (2025) 5713",
+  "arxiv": "2505.00274",
+  "doi": "10.1140/epjs/s11734-025-01967-4",
+  "inspire": 2917996
+ },
+ {
+  "key": "FCC:2025jtd",
+  "cat": "report",
+  "title": "Future Circular Collider Feasibility Study Report",
+  "authors": [
+   "FCC Collaboration (1474 authors)"
+  ],
+  "n_authors": 1474,
+  "date": "2025-04-25",
+  "year": 2025,
+  "journal": "Eur. Phys. J. ST 234 (2025) 5113",
+  "arxiv": "2505.00273",
+  "doi": "10.1140/epjs/s11734-025-01958-5",
+  "inspire": 2918004
+ },
+ {
+  "key": "Abidi:2025mdw",
+  "cat": "paper",
+  "title": "FCC feasibility studies: Impact of tracker- and calorimeter-detector performance on jet flavor identification and Higgs physics analyses",
+  "authors": [
+   "Haider Abidi et al. (15 authors)"
+  ],
+  "n_authors": 15,
+  "date": "2025-04-15",
+  "year": 2025,
+  "journal": "Phys. Rev. D 112 (2025) 052002",
+  "arxiv": "2504.11103",
+  "doi": "10.1103/m2zr-26yf",
+  "inspire": 2912144
+ },
+ {
+  "key": "Gessner:2025acq",
+  "cat": "report",
+  "title": "Design Initiative for a 10 TeV pCM Wakefield Collider",
+  "authors": [
+   "Spencer Gessner et al. (247 authors)"
+  ],
+  "n_authors": 247,
+  "date": "2025-03-26",
+  "year": 2025,
+  "journal": "",
+  "arxiv": "2503.20214",
+  "doi": null,
+  "inspire": 2904424
+ },
+ {
+  "key": "LinearColliderVision:2025hlt",
+  "cat": "report",
+  "title": "A linear collider vision for the future of particle physics",
+  "authors": [
+   "Linear Collider Vision Collaboration (449 authors)"
+  ],
+  "n_authors": 449,
+  "date": "2025-03-25",
+  "year": 2025,
+  "journal": "Eur. Phys. J. ST 235 (2026) 1641",
+  "arxiv": "2503.19983",
+  "doi": "10.1140/epjs/s11734-026-02153-w",
+  "inspire": 2904473
+ },
+ {
+  "key": "Jaskiewicz:2024xkd",
+  "cat": "paper",
+  "title": "The structure of quark mass corrections in the gg → HH amplitude at high-energy",
+  "authors": [
+   "Sebastian Jaskiewicz",
+   "Stephen Jones",
+   "Robert Szafron",
+   "Yannick Ulrich"
+  ],
+  "n_authors": 4,
+  "date": "2024-12-31",
+  "year": 2024,
+  "journal": "JHEP 09 (2025) 015",
+  "arxiv": "2501.00587",
+  "doi": "10.1007/JHEP09(2025)015",
+  "inspire": 2864415
+ },
+ {
+  "key": "Fontes:2024yvw",
+  "cat": "paper",
+  "title": "An effective field theory for muon conversion and muon decay-in-orbit",
+  "authors": [
+   "Duarte Fontes",
+   "Robert Szafron"
+  ],
+  "n_authors": 2,
+  "date": "2024-12-07",
+  "year": 2024,
+  "journal": "JHEP 05 (2025) 171",
+  "arxiv": "2412.05702",
+  "doi": "10.1007/JHEP05(2025)171",
+  "inspire": 2857319
+ },
+ {
+  "key": "Asteriadis:2024xts",
+  "cat": "paper",
+  "title": "e<sup>+</sup>e<sup>−</sup> → ZH process in the SMEFT beyond leading order",
+  "authors": [
+   "Konstantin Asteriadis",
+   "Sally Dawson",
+   "Pier Paolo Giardino",
+   "Robert Szafron"
+  ],
+  "n_authors": 4,
+  "date": "2024-09-17",
+  "year": 2024,
+  "journal": "JHEP 02 (2025) 162",
+  "arxiv": "2409.11466",
+  "doi": "10.1007/JHEP02(2025)162",
+  "inspire": 2829748
+ },
+ {
+  "key": "Schoenleber:2024ihr",
+  "cat": "paper",
+  "title": "All order factorization for virtual Compton scattering at next-to-leading power",
+  "authors": [
+   "Jakob Schoenleber",
+   "Robert Szafron"
+  ],
+  "n_authors": 2,
+  "date": "2024-07-12",
+  "year": 2024,
+  "journal": "JHEP 11 (2024) 031",
+  "arxiv": "2407.09263",
+  "doi": "10.1007/JHEP11(2024)031",
+  "inspire": 2807387
+ },
+ {
+  "key": "Asteriadis:2024xuk",
+  "cat": "paper",
+  "title": "Impact of Next-to-Leading-Order Weak Standard-Model-Effective-Field-Theory Corrections in e<sup>+</sup>e<sup>−</sup> → ZH",
+  "authors": [
+   "Konstantin Asteriadis",
+   "Sally Dawson",
+   "Pier Paolo Giardino",
+   "Robert Szafron"
+  ],
+  "n_authors": 4,
+  "date": "2024-06-05",
+  "year": 2024,
+  "journal": "Phys. Rev. Lett. 133 (2024) 231801",
+  "arxiv": "2406.03557",
+  "doi": "10.1103/PhysRevLett.133.231801",
+  "inspire": 2856519
+ },
+ {
+  "key": "Barata:2024nqo",
+  "cat": "paper",
+  "title": "Leading order track functions in a hot and dense QGP",
+  "authors": [
+   "João Barata",
+   "Robert Szafron"
+  ],
+  "n_authors": 2,
+  "date": "2024-01-08",
+  "year": 2024,
+  "journal": "Phys. Rev. D 110 (2024) L031501",
+  "arxiv": "2401.04164",
+  "doi": "10.1103/PhysRevD.110.L031501",
+  "inspire": 2744900
+ },
+ {
+  "key": "Barata:2023bhh",
+  "cat": "paper",
+  "title": "Advancing the understanding of energy-energy correlators in heavy-ion collisions",
+  "authors": [
+   "João Barata",
+   "Paul Caucal",
+   "Alba Soto-Ontoso",
+   "Robert Szafron"
+  ],
+  "n_authors": 4,
+  "date": "2023-12-19",
+  "year": 2023,
+  "journal": "JHEP 11 (2024) 060",
+  "arxiv": "2312.12527",
+  "doi": "10.1007/JHEP11(2024)060",
+  "inspire": 2739173
+ },
+ {
+  "key": "Hurth:2023eqt",
+  "cat": "proceedings",
+  "title": "Endpoint divergences in inclusive B̄ → X<sub>s</sub>γ",
+  "authors": [
+   "Tobias Hurth",
+   "Robert Szafron"
+  ],
+  "n_authors": 2,
+  "date": "2023-09-22",
+  "year": 2023,
+  "journal": "PoS FPCP2023 006",
+  "arxiv": "2312.10450",
+  "doi": "10.22323/1.445.0006",
+  "inspire": 2723603
+ },
+ {
+  "key": "Hurth:2023paz",
+  "cat": "paper",
+  "title": "Refactorisation in subleading B̄ → X<sub>s</sub>γ",
+  "authors": [
+   "Tobias Hurth",
+   "Robert Szafron"
+  ],
+  "n_authors": 2,
+  "date": "2023-01-04",
+  "year": 2023,
+  "journal": "Nucl. Phys. B 991 (2023) 116200",
+  "arxiv": "2301.01739",
+  "doi": "10.1016/j.nuclphysb.2023.116200",
+  "inspire": 2620311
+ },
+ {
+  "key": "Davoudiasl:2022gdg",
+  "cat": "paper",
+  "title": "Muon g−2 and a Geocentric New Field",
+  "authors": [
+   "Hooman Davoudiasl",
+   "Robert Szafron"
+  ],
+  "n_authors": 2,
+  "date": "2022-10-26",
+  "year": 2022,
+  "journal": "Phys. Rev. Lett. 130 (2023) 181802",
+  "arxiv": "2210.14959",
+  "doi": "10.1103/PhysRevLett.130.181802",
+  "inspire": 2172177
+ },
+ {
+  "key": "Beneke:2022pue",
+  "cat": "paper",
+  "title": "Soft-Collinear Gravity and Soft Theorems",
+  "authors": [
+   "Martin Beneke",
+   "Patrick Hager",
+   "Robert Szafron"
+  ],
+  "n_authors": 3,
+  "date": "2022-10-17",
+  "year": 2022,
+  "journal": "",
+  "arxiv": "2210.09336",
+  "doi": "10.1007/978-981-19-3079-9_4-1",
+  "inspire": 2166806
+ },
+ {
+  "key": "Baumgart:2022yty",
+  "cat": "report",
+  "title": "Snowmass Theory Frontier: Effective Field Theory",
+  "authors": [
+   "Matthew Baumgart et al. (37 authors)"
+  ],
+  "n_authors": 37,
+  "date": "2022-10-06",
+  "year": 2022,
+  "journal": "",
+  "arxiv": "2210.03199",
+  "doi": null,
+  "inspire": 2162553
+ },
+ {
+  "key": "Maltoni:2022bqs",
+  "cat": "report",
+  "title": "TF07 Snowmass Report: Theory of Collider Phenomena",
+  "authors": [
+   "F. Maltoni et al. (346 authors)"
+  ],
+  "n_authors": 346,
+  "date": "2022-10-05",
+  "year": 2022,
+  "journal": "",
+  "arxiv": "2210.02591",
+  "doi": "10.2172/1898811",
+  "inspire": 2161664
+ },
+ {
+  "key": "Boughezal:2022cbl",
+  "cat": "report",
+  "title": "Theory Techniques for Precision Physics -- Snowmass 2021 TF06 Topical Group Report",
+  "authors": [
+   "Radja Boughezal et al. (29 authors)"
+  ],
+  "n_authors": 29,
+  "date": "2022-09-21",
+  "year": 2022,
+  "journal": "",
+  "arxiv": "2209.10639",
+  "doi": null,
+  "inspire": 2155213
+ },
+ {
+  "key": "Baglio:2022wzu",
+  "cat": "paper",
+  "title": "Inclusive production cross sections at N<sup>3</sup>LO",
+  "authors": [
+   "Julien Baglio",
+   "Claude Duhr",
+   "Bernhard Mistlberger",
+   "Robert Szafron"
+  ],
+  "n_authors": 4,
+  "date": "2022-09-13",
+  "year": 2022,
+  "journal": "JHEP 12 (2022) 066",
+  "arxiv": "2209.06138",
+  "doi": "10.1007/JHEP12(2022)066",
+  "inspire": 2151031
+ },
+ {
+  "key": "Karshenboim:2022pod",
+  "cat": "paper",
+  "title": "The Complete α<sup>8</sup>m Contributions to the 1s Lamb Shift in Hydrogen",
+  "authors": [
+   "S.G. Karshenboim",
+   "A. Ozawa",
+   "V.A. Shelyuto",
+   "E.Yu. Korzinin",
+   "Robert Szafron",
+   "V.G. Ivanov"
+  ],
+  "n_authors": 6,
+  "date": "2022-08-16",
+  "year": 2022,
+  "journal": "Phys. Part. Nucl. 53 (2022) 773",
+  "arxiv": null,
+  "doi": "10.1134/S1063779622040074",
+  "inspire": 2139732
+ },
+ {
+  "key": "Beneke:2022zkz",
+  "cat": "proceedings",
+  "title": "Endpoint factorization and next-to-leading power resummation of gluon thrust",
+  "authors": [
+   "Martin Beneke",
+   "Mathias Garny",
+   "Sebastian Jaskiewicz",
+   "Julian Strohm",
+   "Robert Szafron",
+   "Leonardo Vernazza",
+   "Jian Wang"
+  ],
+  "n_authors": 7,
+  "date": "2022-07-28",
+  "year": 2022,
+  "journal": "PoS LL2022 (2022) 068",
+  "arxiv": "2207.14199",
+  "doi": "10.22323/1.416.0068",
+  "inspire": 2127426
+ },
+ {
+  "key": "Abreu:2022zgo",
+  "cat": "paper",
+  "title": "Quark and gluon two-loop beam functions for leading-jet p<sub>T</sub> and slicing at NNLO",
+  "authors": [
+   "Samuel Abreu",
+   "Jonathan R. Gaunt",
+   "Pier Francesco Monni",
+   "Luca Rottoli",
+   "Robert Szafron"
+  ],
+  "n_authors": 5,
+  "date": "2022-07-14",
+  "year": 2022,
+  "journal": "JHEP 04 (2023) 127",
+  "arxiv": "2207.07037",
+  "doi": "10.1007/JHEP04(2023)127",
+  "inspire": 2112455
+ },
+ {
+  "key": "Beneke:2022obx",
+  "cat": "paper",
+  "title": "Next-to-leading power endpoint factorization and resummation for off-diagonal “gluon” thrust",
+  "authors": [
+   "M. Beneke",
+   "M. Garny",
+   "S. Jaskiewicz",
+   "J. Strohm",
+   "Robert Szafron",
+   "L. Vernazza",
+   "J. Wang"
+  ],
+  "n_authors": 7,
+  "date": "2022-05-09",
+  "year": 2022,
+  "journal": "JHEP 07 (2022) 144",
+  "arxiv": "2205.04479",
+  "doi": "10.1007/JHEP07(2022)144",
+  "inspire": 2079393
+ },
+ {
+  "key": "Davoudiasl:2022kdq",
+  "cat": "paper",
+  "title": "Is the θ̄ Parameter of QCD Constant?",
+  "authors": [
+   "Hooman Davoudiasl",
+   "Julia Gehrlein",
+   "Robert Szafron"
+  ],
+  "n_authors": 3,
+  "date": "2022-04-20",
+  "year": 2022,
+  "journal": "Phys. Rev. Lett. 129 (2022) 161802",
+  "arxiv": "2204.09694",
+  "doi": "10.1103/PhysRevLett.129.161802",
+  "inspire": 2164926
+ },
+ {
+  "key": "Abreu:2022sdc",
+  "cat": "paper",
+  "title": "The analytic two-loop soft function for leading-jet p<sub>T</sub>",
+  "authors": [
+   "Samuel Abreu",
+   "Jonathan R. Gaunt",
+   "Pier Francesco Monni",
+   "Robert Szafron"
+  ],
+  "n_authors": 4,
+  "date": "2022-04-06",
+  "year": 2022,
+  "journal": "JHEP 08 (2022) 268",
+  "arxiv": "2204.02987",
+  "doi": "10.1007/JHEP08(2022)268",
+  "inspire": 2064338
+ },
+ {
+  "key": "vanBeekveld:2022blq",
+  "cat": "report",
+  "title": "Snowmass 2021 White Paper: Resummation for future colliders",
+  "authors": [
+   "Melissa van Beekveld et al. (11 authors)"
+  ],
+  "n_authors": 11,
+  "date": "2022-03-15",
+  "year": 2022,
+  "journal": "",
+  "arxiv": "2203.07907",
+  "doi": null,
+  "inspire": 2052538
+ },
+ {
+  "key": "Baumgart:2022vwr",
+  "cat": "report",
+  "title": "Snowmass White Paper: Effective Field Theories for Dark Matter Phenomenology",
+  "authors": [
+   "Matthew Baumgart et al. (13 authors)"
+  ],
+  "n_authors": 13,
+  "date": "2022-03-15",
+  "year": 2022,
+  "journal": "",
+  "arxiv": "2203.08204",
+  "doi": null,
+  "inspire": 2053432
+ },
+ {
+  "key": "Mu2e-II:2022blh",
+  "cat": "report",
+  "title": "Mu2e-II: Muon to electron conversion with PIP-II",
+  "authors": [
+   "Mu2e-II Collaboration (107 authors)"
+  ],
+  "n_authors": 107,
+  "date": "2022-03-14",
+  "year": 2022,
+  "journal": "",
+  "arxiv": "2203.07569",
+  "doi": null,
+  "inspire": 2052525
+ },
+ {
+  "key": "Heeck:2022wer",
+  "cat": "paper",
+  "title": "Isotope dependence of muon-to-electron conversion",
+  "authors": [
+   "Julian Heeck",
+   "Robert Szafron",
+   "Yuichi Uesaka"
+  ],
+  "n_authors": 3,
+  "date": "2022-03-01",
+  "year": 2022,
+  "journal": "Nucl. Phys. B 980 (2022) 115833",
+  "arxiv": "2203.00702",
+  "doi": "10.1016/j.nuclphysb.2022.115833",
+  "inspire": 2043485
+ },
+ {
+  "key": "Beneke:2021aip",
+  "cat": "paper",
+  "title": "Soft-collinear gravity beyond the leading power",
+  "authors": [
+   "Martin Beneke",
+   "Patrick Hager",
+   "Robert Szafron"
+  ],
+  "n_authors": 3,
+  "date": "2021-12-09",
+  "year": 2021,
+  "journal": "JHEP 03 (2022) 080",
+  "arxiv": "2112.04983",
+  "doi": "10.1007/JHEP03(2022)080",
+  "inspire": 1986842
+ },
+ {
+  "key": "Heeck:2021adh",
+  "cat": "paper",
+  "title": "Isotope dependence of muon decay in orbit",
+  "authors": [
+   "Julian Heeck",
+   "Robert Szafron",
+   "Yuichi Uesaka"
+  ],
+  "n_authors": 3,
+  "date": "2021-10-27",
+  "year": 2021,
+  "journal": "Phys. Rev. D 105 (2022) 053006",
+  "arxiv": "2110.14667",
+  "doi": "10.1103/PhysRevD.105.053006",
+  "inspire": 1954854
+ },
+ {
+  "key": "Beneke:2021umj",
+  "cat": "paper",
+  "title": "Gravitational soft theorem from emergent soft gauge symmetries",
+  "authors": [
+   "Martin Beneke",
+   "Patrick Hager",
+   "Robert Szafron"
+  ],
+  "n_authors": 3,
+  "date": "2021-10-06",
+  "year": 2021,
+  "journal": "JHEP 03 (2022) 199",
+  "arxiv": "2110.02969",
+  "doi": "10.1007/JHEP03(2022)199",
+  "inspire": 1940005
+ },
+ {
+  "key": "Duhr:2021mfd",
+  "cat": "paper",
+  "title": "An analysis of Bayesian estimates for missing higher orders in perturbative calculations",
+  "authors": [
+   "Claude Duhr",
+   "Alexander Huss",
+   "Aleksas Mazeliauskas",
+   "Robert Szafron"
+  ],
+  "n_authors": 4,
+  "date": "2021-06-08",
+  "year": 2021,
+  "journal": "JHEP 09 (2021) 122",
+  "arxiv": "2106.04585",
+  "doi": "10.1007/JHEP09(2021)122",
+  "inspire": 1867838
+ },
+ {
+  "key": "Beneke:2020vff",
+  "cat": "paper",
+  "title": "Sommerfeld-corrected relic abundance of wino dark matter with NLO electroweak potentials",
+  "authors": [
+   "Martin Beneke",
+   "Robert Szafron",
+   "Kai Urban"
+  ],
+  "n_authors": 3,
+  "date": "2020-09-01",
+  "year": 2020,
+  "journal": "JHEP 02 (2021) 020",
+  "arxiv": "2009.00640",
+  "doi": "10.1007/JHEP02(2021)020",
+  "inspire": 1814611
+ },
+ {
+  "key": "Czarnecki:2020kzi",
+  "cat": "paper",
+  "title": "Logarithmically enhanced Euler-Heisenberg Lagrangian contribution to the electron gyromagnetic factor",
+  "authors": [
+   "Andrzej Czarnecki",
+   "Jan Piclum",
+   "Robert Szafron"
+  ],
+  "n_authors": 3,
+  "date": "2020-08-17",
+  "year": 2020,
+  "journal": "Phys. Rev. A 102 (2020) 050801",
+  "arxiv": "2008.07550",
+  "doi": "10.1103/PhysRevA.102.050801",
+  "inspire": 1812100
+ },
+ {
+  "key": "Beneke:2020ibj",
+  "cat": "paper",
+  "title": "Large-x resummation of off-diagonal deep-inelastic parton scattering from d-dimensional refactorization",
+  "authors": [
+   "Martin Beneke",
+   "Mathias Garny",
+   "Sebastian Jaskiewicz",
+   "Robert Szafron",
+   "Leonardo Vernazza",
+   "Jian Wang"
+  ],
+  "n_authors": 6,
+  "date": "2020-08-11",
+  "year": 2020,
+  "journal": "JHEP 10 (2020) 196",
+  "arxiv": "2008.04943",
+  "doi": "10.1007/JHEP10(2020)196",
+  "inspire": 1811435
+ },
+ {
+  "key": "Beneke:2019mua",
+  "cat": "paper",
+  "title": "Leading-logarithmic threshold resummation of Higgs production in gluon fusion at next-to-leading power",
+  "authors": [
+   "Martin Beneke",
+   "Mathias Garny",
+   "Sebastian Jaskiewicz",
+   "Robert Szafron",
+   "Leonardo Vernazza",
+   "Jian Wang"
+  ],
+  "n_authors": 6,
+  "date": "2019-10-28",
+  "year": 2019,
+  "journal": "JHEP 01 (2020) 094",
+  "arxiv": "1910.12685",
+  "doi": "10.1007/JHEP01(2020)094",
+  "inspire": 1761491
+ },
+ {
+  "key": "Beneke:2019qaa",
+  "cat": "paper",
+  "title": "Wino potential and Sommerfeld effect at NLO",
+  "authors": [
+   "Martin Beneke",
+   "Robert Szafron",
+   "Kai Urban"
+  ],
+  "n_authors": 3,
+  "date": "2019-09-10",
+  "year": 2019,
+  "journal": "Phys. Lett. B 800 (2020) 135112",
+  "arxiv": "1909.04584",
+  "doi": "10.1016/j.physletb.2019.135112",
+  "inspire": 1753417
+ },
+ {
+  "key": "Szafron:2019tho",
+  "cat": "paper",
+  "title": "Virtual Delbrück scattering and the Lamb shift in light hydrogenlike atoms",
+  "authors": [
+   "Robert Szafron",
+   "Evgeny Yu. Korzinin",
+   "Valery A. Shelyuto",
+   "Vladimir G. Ivanov",
+   "Savely G. Karshenboim"
+  ],
+  "n_authors": 5,
+  "date": "2019-09-09",
+  "year": 2019,
+  "journal": "Phys. Rev. A 100 (2019) 032507",
+  "arxiv": "1909.04116",
+  "doi": "10.1103/PhysRevA.100.032507",
+  "inspire": 1753408
+ },
+ {
+  "key": "Beneke:2019slt",
+  "cat": "paper",
+  "title": "Power-enhanced leading-logarithmic QED corrections to B<sub>q</sub> → μ<sup>+</sup>μ<sup>−</sup>",
+  "authors": [
+   "Martin Beneke",
+   "Christoph Bobeth",
+   "Robert Szafron"
+  ],
+  "n_authors": 3,
+  "date": "2019-08-19",
+  "year": 2019,
+  "journal": "JHEP 10 (2019) 232",
+  "arxiv": "1908.07011",
+  "doi": "10.1007/JHEP10(2019)232",
+  "inspire": 1750326
+ },
+ {
+  "key": "Beneke:2019kgv",
+  "cat": "paper",
+  "title": "Violation of the Kluberg-Stern-Zuber theorem in SCET",
+  "authors": [
+   "Martin Beneke",
+   "Mathias Garny",
+   "Robert Szafron",
+   "Jian Wang"
+  ],
+  "n_authors": 4,
+  "date": "2019-07-11",
+  "year": 2019,
+  "journal": "JHEP 09 (2019) 101",
+  "arxiv": "1907.05463",
+  "doi": "10.1007/JHEP09(2019)101",
+  "inspire": 1743785
+ },
+ {
+  "key": "Karshenboim:2019iuq",
+  "cat": "paper",
+  "title": "The Lamb shift of the 1s state in hydrogen: Two-loop and three-loop contributions",
+  "authors": [
+   "Savely G. Karshenboim",
+   "Akira Ozawa",
+   "Valery A. Shelyuto",
+   "Robert Szafron",
+   "Vladimir G. Ivanov"
+  ],
+  "n_authors": 5,
+  "date": "2019-06-26",
+  "year": 2019,
+  "journal": "Phys. Lett. B 795 (2019) 432",
+  "arxiv": "1906.11105",
+  "doi": "10.1016/j.physletb.2019.06.023",
+  "inspire": 1741456
+ },
+ {
+  "key": "Proceedings:2019vxr",
+  "cat": "report",
+  "title": "Theory for the FCC-ee",
+  "authors": [
+   "A. Blondel et al. (86 authors)"
+  ],
+  "n_authors": 86,
+  "date": "2019-05-13",
+  "year": 2019,
+  "journal": "",
+  "arxiv": "1905.05078",
+  "doi": "10.23731/CYRM-2020-003",
+  "inspire": 1734438
+ },
+ {
+  "key": "Bobeth:2019sfp",
+  "cat": "proceedings",
+  "title": "Effective field theory approach to QED corrections in flavour physics",
+  "authors": [
+   "C. Bobeth",
+   "Robert Szafron"
+  ],
+  "n_authors": 2,
+  "date": "2019-05-13",
+  "year": 2019,
+  "journal": "CERN Yellow Rep. Monogr. 3 (2020) 107",
+  "arxiv": null,
+  "doi": "10.23731/CYRM-2020-003.107",
+  "inspire": 1737376
+ },
+ {
+  "key": "Korzinin:2018tnx",
+  "cat": "paper",
+  "title": "Light-by-light-scattering contributions to the Lamb shift in light muonic atoms",
+  "authors": [
+   "Evgeny Yu. Korzinin",
+   "Valery A. Shelyuto",
+   "Vladimir G. Ivanov",
+   "Robert Szafron",
+   "Savely G. Karshenboim"
+  ],
+  "n_authors": 5,
+  "date": "2018-12-21",
+  "year": 2018,
+  "journal": "Phys. Rev. A 98 (2018) 062519",
+  "arxiv": "1812.09159",
+  "doi": "10.1103/PhysRevA.98.062519",
+  "inspire": 1711185
+ },
+ {
+  "key": "Beneke:2018gvs",
+  "cat": "paper",
+  "title": "Leading-logarithmic threshold resummation of the Drell-Yan process at next-to-leading power",
+  "authors": [
+   "Martin Beneke",
+   "Alessandro Broggio",
+   "Mathias Garny",
+   "Sebastian Jaskiewicz",
+   "Robert Szafron",
+   "Leonardo Vernazza",
+   "Jian Wang"
+  ],
+  "n_authors": 7,
+  "date": "2018-09-27",
+  "year": 2018,
+  "journal": "JHEP 03 (2019) 043",
+  "arxiv": "1809.10631",
+  "doi": "10.1007/JHEP03(2019)043",
+  "inspire": 1695861
+ },
+ {
+  "key": "Beneke:2018rbh",
+  "cat": "paper",
+  "title": "Anomalous dimension of subleading-power N-jet operators. Part II",
+  "authors": [
+   "Martin Beneke",
+   "Mathias Garny",
+   "Robert Szafron",
+   "Jian Wang"
+  ],
+  "n_authors": 4,
+  "date": "2018-08-14",
+  "year": 2018,
+  "journal": "JHEP 11 (2018) 112",
+  "arxiv": "1808.04742",
+  "doi": "10.1007/JHEP11(2018)112",
+  "inspire": 1687213
+ },
+ {
+  "key": "Beneke:2017mmf",
+  "cat": "proceedings",
+  "title": "Subleading-power N-jet operators and the LBK amplitude in SCET",
+  "authors": [
+   "Martin Beneke",
+   "Mathias Garny",
+   "Robert Szafron",
+   "Jian Wang"
+  ],
+  "n_authors": 4,
+  "date": "2017-12-20",
+  "year": 2017,
+  "journal": "PoS RADCOR2017 (2017) 048",
+  "arxiv": "1712.07462",
+  "doi": "10.22323/1.290.0048",
+  "inspire": 1644393
+ },
+ {
+  "key": "Beneke:2017ztn",
+  "cat": "paper",
+  "title": "Anomalous dimension of subleading-power N-jet operators",
+  "authors": [
+   "Martin Beneke",
+   "Mathias Garny",
+   "Robert Szafron",
+   "Jian Wang"
+  ],
+  "n_authors": 4,
+  "date": "2017-12-12",
+  "year": 2017,
+  "journal": "JHEP 03 (2018) 001",
+  "arxiv": "1712.04416",
+  "doi": "10.1007/JHEP03(2018)001",
+  "inspire": 1642745
+ },
+ {
+  "key": "Czarnecki:2017kva",
+  "cat": "paper",
+  "title": "Two-loop binding corrections to the electron gyromagnetic factor",
+  "authors": [
+   "Andrzej Czarnecki",
+   "Matthew Dowling",
+   "Jan Piclum",
+   "Robert Szafron"
+  ],
+  "n_authors": 4,
+  "date": "2017-10-31",
+  "year": 2017,
+  "journal": "Phys. Rev. Lett. 120 (2018) 043203",
+  "arxiv": "1711.00190",
+  "doi": "10.1103/PhysRevLett.120.043203",
+  "inspire": 1633857
+ },
+ {
+  "key": "Beneke:2017vpq",
+  "cat": "paper",
+  "title": "Enhanced electromagnetic correction to the rare B-meson decay B<sub>s,d</sub> → μ<sup>+</sup>μ<sup>−</sup>",
+  "authors": [
+   "Martin Beneke",
+   "Christoph Bobeth",
+   "Robert Szafron"
+  ],
+  "n_authors": 3,
+  "date": "2017-08-30",
+  "year": 2017,
+  "journal": "Phys. Rev. Lett. 120 (2018) 011801",
+  "arxiv": "1708.09152",
+  "doi": "10.1103/PhysRevLett.120.011801",
+  "inspire": 1620709
+ },
+ {
+  "key": "Szafron:2017guu",
+  "cat": "proceedings",
+  "title": "Radiative Corrections in Bound States",
+  "authors": [
+   "Robert Szafron"
+  ],
+  "n_authors": 1,
+  "date": "2017",
+  "year": 2017,
+  "journal": "Acta Phys. Polon. B 48 (2017) 2183",
+  "arxiv": null,
+  "doi": "10.5506/APhysPolB.48.2183",
+  "inspire": 1668761
+ },
+ {
+  "key": "Czarnecki:2016lzl",
+  "cat": "paper",
+  "title": "Light-by-light scattering in the Lamb shift and the bound electron g factor",
+  "authors": [
+   "Andrzej Czarnecki",
+   "Robert Szafron"
+  ],
+  "n_authors": 2,
+  "date": "2016-11-15",
+  "year": 2016,
+  "journal": "Phys. Rev. A 94 (2016) 060501",
+  "arxiv": "1611.04875",
+  "doi": "10.1103/PhysRevA.94.060501",
+  "inspire": 1498113
+ },
+ {
+  "key": "Szafron:2016cbv",
+  "cat": "paper",
+  "title": "Bound muon decay spectrum in the leading logarithmic accuracy",
+  "authors": [
+   "Robert Szafron",
+   "Andrzej Czarnecki"
+  ],
+  "n_authors": 2,
+  "date": "2016-08-18",
+  "year": 2016,
+  "journal": "Phys. Rev. D 94 (2016) 051301",
+  "arxiv": "1608.05447",
+  "doi": "10.1103/PhysRevD.94.051301",
+  "inspire": 1482652
+ },
+ {
+  "key": "Contino:2016spe",
+  "cat": "report",
+  "title": "Physics at a 100 TeV pp collider: Higgs and EW symmetry breaking studies",
+  "authors": [
+   "R. Contino et al. (77 authors)"
+  ],
+  "n_authors": 77,
+  "date": "2016-06-30",
+  "year": 2016,
+  "journal": "CERN Yellow Rep. (2017) 255",
+  "arxiv": "1606.09408",
+  "doi": "10.23731/CYRM-2017-003.255",
+  "inspire": 1473190
+ },
+ {
+  "key": "Golling:2016gvc",
+  "cat": "report",
+  "title": "Physics at a 100 TeV pp collider: beyond the Standard Model phenomena",
+  "authors": [
+   "T. Golling et al. (114 authors)"
+  ],
+  "n_authors": 114,
+  "date": "2016-06-02",
+  "year": 2016,
+  "journal": "CERN Yellow Rep. (2017) 441",
+  "arxiv": "1606.00947",
+  "doi": "10.23731/CYRM-2017-003.441",
+  "inspire": 1467223
+ },
+ {
+  "key": "Czarnecki:2016xbs",
+  "cat": "proceedings",
+  "title": "New physics searches with muons: Theoretical review",
+  "authors": [
+   "Andrzej Czarnecki",
+   "Robert Szafron"
+  ],
+  "n_authors": 2,
+  "date": "2016-04-20",
+  "year": 2016,
+  "journal": "J. Univ. Sci. Tech. China 46 (2016) 407",
+  "arxiv": null,
+  "doi": "10.3969/j.issn.0253-2778.2016.05.008",
+  "inspire": 1519547
+ },
+ {
+  "key": "Gluza:2016qqv",
+  "cat": "paper",
+  "title": "Lepton number violation and ‘Diracness’ of massive neutrinos composed of Majorana states",
+  "authors": [
+   "Janusz Gluza",
+   "Tomasz Jelinski",
+   "Robert Szafron"
+  ],
+  "n_authors": 3,
+  "date": "2016-04-05",
+  "year": 2016,
+  "journal": "Phys. Rev. D 93 (2016) 113017",
+  "arxiv": "1604.01388",
+  "doi": "10.1103/PhysRevD.93.113017",
+  "inspire": 1442385
+ },
+ {
+  "key": "Szafron:2015mxa",
+  "cat": "paper",
+  "title": "Shape function in QED and bound muon decays",
+  "authors": [
+   "Robert Szafron",
+   "Andrzej Czarnecki"
+  ],
+  "n_authors": 2,
+  "date": "2015-06-02",
+  "year": 2015,
+  "journal": "Phys. Rev. D 92 (2015) 053004",
+  "arxiv": "1506.00975",
+  "doi": "10.1103/PhysRevD.92.053004",
+  "inspire": 1374242
+ },
+ {
+  "key": "Szafron:2015kja",
+  "cat": "paper",
+  "title": "High-energy electrons from the muon decay in orbit: radiative corrections",
+  "authors": [
+   "Robert Szafron",
+   "Andrzej Czarnecki"
+  ],
+  "n_authors": 2,
+  "date": "2015-05-19",
+  "year": 2015,
+  "journal": "Phys. Lett. B 753 (2016) 61",
+  "arxiv": "1505.05237",
+  "doi": "10.1016/j.physletb.2015.12.008",
+  "inspire": 1371848
+ },
+ {
+  "key": "Bambhaniya:2015wna",
+  "cat": "paper",
+  "title": "Search for doubly charged Higgs bosons through vector boson fusion at the LHC and beyond",
+  "authors": [
+   "G. Bambhaniya",
+   "J. Chakrabortty",
+   "J. Gluza",
+   "T. Jelinski",
+   "Robert Szafron"
+  ],
+  "n_authors": 5,
+  "date": "2015-04-15",
+  "year": 2015,
+  "journal": "Phys. Rev. D 92 (2015) 015016",
+  "arxiv": "1504.03999",
+  "doi": "10.1103/PhysRevD.92.015016",
+  "inspire": 1359796
+ },
+ {
+  "key": "Szafron:2015wbm",
+  "cat": "proceedings",
+  "title": "Bound Muon Decay",
+  "authors": [
+   "Robert Szafron"
+  ],
+  "n_authors": 1,
+  "date": "2015",
+  "year": 2015,
+  "journal": "Acta Phys. Polon. B 46 (2015) 2279",
+  "arxiv": null,
+  "doi": "10.5506/APhysPolB.46.2279",
+  "inspire": 1408032
+ },
+ {
+  "key": "Czarnecki:2014cxa",
+  "cat": "paper",
+  "title": "Michel decay spectrum for a muon bound to a nucleus",
+  "authors": [
+   "Andrzej Czarnecki",
+   "Matthew Dowling",
+   "Xavier Garcia i Tormo",
+   "William J. Marciano",
+   "Robert Szafron"
+  ],
+  "n_authors": 5,
+  "date": "2014-06-13",
+  "year": 2014,
+  "journal": "Phys. Rev. D 90 (2014) 093002",
+  "arxiv": "1406.3575",
+  "doi": "10.1103/PhysRevD.90.093002",
+  "inspire": 1300548
+ },
+ {
+  "key": "Caola:2014daa",
+  "cat": "paper",
+  "title": "Muon decay spin asymmetry",
+  "authors": [
+   "Fabrizio Caola",
+   "Andrzej Czarnecki",
+   "Yi Liang",
+   "Kirill Melnikov",
+   "Robert Szafron"
+  ],
+  "n_authors": 5,
+  "date": "2014-03-13",
+  "year": 2014,
+  "journal": "Phys. Rev. D 90 (2014) 053004",
+  "arxiv": "1403.3386",
+  "doi": "10.1103/PhysRevD.90.053004",
+  "inspire": 1285755
+ },
+ {
+  "key": "Bambhaniya:2013wza",
+  "cat": "paper",
+  "title": "Left-Right Symmetry and the Charged Higgs Bosons at the LHC",
+  "authors": [
+   "G. Bambhaniya",
+   "J. Chakrabortty",
+   "J. Gluza",
+   "M. Kordiaczyńska",
+   "Robert Szafron"
+  ],
+  "n_authors": 5,
+  "date": "2013-11-17",
+  "year": 2013,
+  "journal": "JHEP 05 (2014) 033",
+  "arxiv": "1311.4144",
+  "doi": "10.1007/JHEP05(2014)033",
+  "inspire": 1264792
+ },
+ {
+  "key": "Szafron:2013wja",
+  "cat": "proceedings",
+  "title": "Rare Muon Decays",
+  "authors": [
+   "Robert Szafron"
+  ],
+  "n_authors": 1,
+  "date": "2013",
+  "year": 2013,
+  "journal": "Acta Phys. Polon. B 44 (2013) 2289",
+  "arxiv": null,
+  "doi": "10.5506/APhysPolB.44.2289",
+  "inspire": 1267756
+ },
+ {
+  "key": "Szafron:2012mi",
+  "cat": "paper",
+  "title": "Oscillation of Dirac and Majorana neutrinos from muon decay in the case of a general interaction",
+  "authors": [
+   "Robert Szafron",
+   "Marek Zralek"
+  ],
+  "n_authors": 2,
+  "date": "2012-10",
+  "year": 2012,
+  "journal": "Phys. Lett. B 718 (2012) 113",
+  "arxiv": "1210.2996",
+  "doi": "10.1016/j.physletb.2012.10.017",
+  "inspire": 1190203
+ },
+ {
+  "key": "Chakrabortty:2012pp",
+  "cat": "paper",
+  "title": "Left-Right Symmetry at LHC and Precise 1-Loop Low Energy Data",
+  "authors": [
+   "J. Chakrabortty",
+   "J. Gluza",
+   "R. Sevillano",
+   "Robert Szafron"
+  ],
+  "n_authors": 4,
+  "date": "2012-04",
+  "year": 2012,
+  "journal": "JHEP 07 (2012) 038",
+  "arxiv": "1204.0736",
+  "doi": "10.1007/JHEP07(2012)038",
+  "inspire": 1102920
+ },
+ {
+  "key": "Szafron:2012vwa",
+  "cat": "thesis",
+  "title": "General description of neutrino oscillations with non-standard interactions",
+  "authors": [
+   "Robert Szafron"
+  ],
+  "n_authors": 1,
+  "date": "2012-03-01",
+  "year": 2012,
+  "journal": "",
+  "arxiv": null,
+  "doi": null,
+  "inspire": 1322173
+ },
+ {
+  "key": "Gluza:2011nm",
+  "cat": "paper",
+  "title": "Real and complex random neutrino mass matrices and theta13",
+  "authors": [
+   "Janusz Gluza",
+   "Robert Szafron"
+  ],
+  "n_authors": 2,
+  "date": "2011-11",
+  "year": 2011,
+  "journal": "Phys. Rev. D 85 (2012) 047701",
+  "arxiv": "1111.7278",
+  "doi": "10.1103/PhysRevD.85.047701",
+  "inspire": 1079444
+ },
+ {
+  "key": "Jegerlehner:2011ti",
+  "cat": "paper",
+  "title": "ρ<sup>0</sup>–γ mixing in the neutral channel pion form factor F<sub>π</sub><sup>e</sup> and its role in comparing e<sup>+</sup>e<sup>−</sup> with τ spectral functions",
+  "authors": [
+   "Fred Jegerlehner",
+   "Robert Szafron"
+  ],
+  "n_authors": 2,
+  "date": "2011-01",
+  "year": 2011,
+  "journal": "Eur. Phys. J. C 71 (2011) 1632",
+  "arxiv": "1101.2872",
+  "doi": "10.1140/epjc/s10052-011-1632-3",
+  "inspire": 884306
+ },
+ {
+  "key": "Szafron:2011zz",
+  "cat": "proceedings",
+  "title": "Non-standard interactions, density matrix and neutrino oscillations",
+  "authors": [
+   "Robert Szafron",
+   "Marek Zralek"
+  ],
+  "n_authors": 2,
+  "date": "2011",
+  "year": 2011,
+  "journal": "Acta Phys. Polon. B 42 (2011) 2501",
+  "arxiv": null,
+  "doi": "10.5506/APhysPolB.42.2501",
+  "inspire": 1112403
+ },
+ {
+  "key": "Szafron:2011bfa",
+  "cat": "proceedings",
+  "title": "Rho-gamma mixing and e<sup>+</sup>e<sup>−</sup> vs. τ spectral functions",
+  "authors": [
+   "Robert Szafron",
+   "Fred Jegerlehner"
+  ],
+  "n_authors": 2,
+  "date": "2011",
+  "year": 2011,
+  "journal": "PoS RADCOR2011 (2011) 035",
+  "arxiv": null,
+  "doi": "10.22323/1.145.0035",
+  "inspire": 1221663
+ },
+ {
+  "key": "Ochman:2010nv",
+  "cat": "proceedings",
+  "title": "New Physics and Neutrino Oscillation",
+  "authors": [
+   "M. Ochman",
+   "Robert Szafron",
+   "M. Zralek"
+  ],
+  "n_authors": 3,
+  "date": "2010-12",
+  "year": 2010,
+  "journal": "Nucl. Phys. B Proc. Suppl. 217 (2011) 347",
+  "arxiv": "1012.4123",
+  "doi": "10.1016/j.nuclphysbps.2011.04.135",
+  "inspire": 881856
+ },
+ {
+  "key": "Szafron:2010fu",
+  "cat": "paper",
+  "title": "Neutrino production states and NSI",
+  "authors": [
+   "Robert Szafron",
+   "Marek Zralek"
+  ],
+  "n_authors": 2,
+  "date": "2010-10",
+  "year": 2010,
+  "journal": "",
+  "arxiv": "1010.6034",
+  "doi": null,
+  "inspire": 874719
+ },
+ {
+  "key": "Szafron:2010zz",
+  "cat": "proceedings",
+  "title": "Neutrino oscillation beyond the Standard Model",
+  "authors": [
+   "Robert Szafron",
+   "M. Zralek"
+  ],
+  "n_authors": 2,
+  "date": "2010",
+  "year": 2010,
+  "journal": "Prog. Part. Nucl. Phys. 64 (2010) 210",
+  "arxiv": null,
+  "doi": "10.1016/j.ppnp.2009.12.012",
+  "inspire": 853517
+ },
+ {
+  "key": "delAguila:2009vv",
+  "cat": "paper",
+  "title": "Evidence for right-handed neutrinos at a neutrino factory",
+  "authors": [
+   "F. del Aguila",
+   "J. de Blas",
+   "Robert Szafron",
+   "J. Wudka",
+   "M. Zralek"
+  ],
+  "n_authors": 5,
+  "date": "2009-11",
+  "year": 2009,
+  "journal": "Phys. Lett. B 683 (2010) 282",
+  "arxiv": "0911.3158",
+  "doi": "10.1016/j.physletb.2009.12.044",
+  "inspire": 837107
+ },
+ {
+  "key": "Szafron:2009zz",
+  "cat": "proceedings",
+  "title": "Can we distinguish Dirac and Majorana neutrinos produced in muon decay?",
+  "authors": [
+   "Robert Szafron",
+   "Marek Zralek"
+  ],
+  "n_authors": 2,
+  "date": "2009",
+  "year": 2009,
+  "journal": "Acta Phys. Polon. B 40 (2009) 3041",
+  "arxiv": null,
+  "doi": null,
+  "inspire": 844413
+ },
+ {
+  "key": "Ochman:2007vn",
+  "cat": "paper",
+  "title": "Neutrino production states in oscillation phenomena: Are they pure or mixed?",
+  "authors": [
+   "Michal Ochman",
+   "Robert Szafron",
+   "Marek Zralek"
+  ],
+  "n_authors": 3,
+  "date": "2007-07",
+  "year": 2007,
+  "journal": "J. Phys. G 35 (2008) 065003",
+  "arxiv": "0707.4089",
+  "doi": "10.1088/0954-3899/35/6/065003",
+  "inspire": 756801
+ }
+]
