@@ -98,7 +98,14 @@ sup, sub { line-height: 0; }
 .scale { display: block; width: 100%; min-width: 900px; height: auto; font-family: var(--sans); }
 .scale .band rect { fill: #e9eef7; stroke: var(--ink); stroke-width: 1.2; transition: fill .15s; }
 .scale .band text { fill: var(--ink); font-size: 17px; font-weight: 600; }
-.scale a.band:hover rect, .scale a.band:focus rect { fill: var(--amber); }
+.scale a.band:hover rect, .scale a.band:focus-visible rect { fill: #ffd98a; }
+.scale a.band.on rect { fill: var(--amber); }
+.scale .hit { fill: transparent; }
+.scale a.eft { cursor: pointer; }
+.scale a.eft:hover path, .scale a.eft.on path { stroke-width: 3; }
+.scale a.eft.on text { font-weight: 700; }
+.scale a:focus { outline: none; }
+.scale a:focus-visible rect { stroke: var(--amber-deep); stroke-width: 3; }
 .scale a.band { cursor: pointer; }
 .scale .axis { stroke: var(--ink); stroke-width: 1.5; }
 .scale .tick { stroke: var(--ink); stroke-width: 1; }
@@ -111,6 +118,11 @@ sup, sub { line-height: 0; }
 .scale .eft text { fill: var(--amber-deep); font-family: var(--serif); font-style: italic; font-size: 19px; }
 
 .scroll-hint { display: none; font-size: 14.5px; color: var(--muted); margin: 14px 0 0; }
+
+.areas { margin-top: 26px; }
+.area { margin-top: 34px; scroll-margin-top: 20px; }
+.area h3 { font-size: 28px; }
+.area .head-row { margin-bottom: 16px; }
 
 /* ---------- lists of papers ---------- */
 .pubs { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink); }
@@ -161,7 +173,8 @@ sup, sub { line-height: 0; }
 /* ---------- research ---------- */
 .topic { display: grid; grid-template-columns: minmax(240px, 340px) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: start; }
 .topic h2 { font-size: clamp(28px, 3.2vw, 38px); margin-bottom: 18px; }
-.fig { margin: 0; position: sticky; top: 24px; }
+.figs { position: sticky; top: 24px; display: grid; gap: 26px; }
+.fig { margin: 0; }
 .fig svg { display: block; width: 100%; height: auto; background: var(--white); border: 1px solid var(--line); border-radius: 8px; }
 .tint .fig svg { background: var(--paper); }
 .fig figcaption { font-size: 14.5px; color: var(--muted); margin-top: 10px; line-height: 1.45; }
@@ -210,7 +223,7 @@ sup, sub { line-height: 0; }
 /* ---------- small screens ---------- */
 @media (max-width: 860px) {
   .about, .topic, .foot-grid { grid-template-columns: 1fr; }
-  .fig { position: static; max-width: 420px; }
+  .figs { position: static; max-width: 420px; }
   .cv-row { grid-template-columns: 1fr; padding: 34px 0; }
   .talk { grid-template-columns: 52px minmax(0, 1fr); }
   .talk .shot { grid-column: 2; grid-row: 2; max-width: 240px; margin-top: 8px; }

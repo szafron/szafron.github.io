@@ -12,7 +12,10 @@
   "journal": "",
   "arxiv": "2610.25091",
   "doi": null,
-  "inspire": 3216281
+  "inspire": 3216281,
+  "topics": [
+   "collider"
+  ]
  },
  {
   "key": "DelPio:2026cld",
@@ -30,7 +33,10 @@
   "journal": "",
   "arxiv": "2610.20551",
   "doi": null,
-  "inspire": 3215229
+  "inspire": 3215229,
+  "topics": [
+   "collider"
+  ]
  },
  {
   "key": "Abreu:2026vuh",
@@ -49,7 +55,10 @@
   "journal": "",
   "arxiv": "2610.03687",
   "doi": null,
-  "inspire": 3211110
+  "inspire": 3211110,
+  "topics": [
+   "collider"
+  ]
  },
  {
   "key": "Abreu:2026oxj",
@@ -68,7 +77,10 @@
   "journal": "",
   "arxiv": "2610.03472",
   "doi": null,
-  "inspire": 3211155
+  "inspire": 3211155,
+  "topics": [
+   "collider"
+  ]
  },
  {
   "key": "Athanasakos:2026cap",
@@ -88,7 +100,10 @@
   "journal": "",
   "arxiv": "2610.00308",
   "doi": null,
-  "inspire": 3210419
+  "inspire": 3210419,
+  "topics": [
+   "future"
+  ]
  },
  {
   "key": "H:2026ksi",
@@ -103,7 +118,10 @@
   "journal": "",
   "arxiv": "2609.04868",
   "doi": null,
-  "inspire": 3200254
+  "inspire": 3200254,
+  "topics": [
+   "collider"
+  ]
  },
  {
   "key": "Beneke:2026miy",
@@ -120,7 +138,10 @@
   "journal": "",
   "arxiv": "2608.25502",
   "doi": null,
-  "inspire": 3196336
+  "inspire": 3196336,
+  "topics": [
+   "eft"
+  ]
  },
  {
   "key": "Fraser:2026ngs",
@@ -138,7 +159,10 @@
   "journal": "",
   "arxiv": "2607.19463",
   "doi": null,
-  "inspire": 3182550
+  "inspire": 3182550,
+  "topics": [
+   "future"
+  ]
  },
  {
   "key": "Schnubel:2026gee",
@@ -155,7 +179,10 @@
   "journal": "JHEP 09 (2026) 221",
   "arxiv": "2604.02859",
   "doi": "10.1007/JHEP09(2026)221",
-  "inspire": 3139166
+  "inspire": 3139166,
+  "topics": [
+   "eft"
+  ]
  },
  {
   "key": "Fontes:2025xbt",
@@ -171,7 +198,11 @@
   "journal": "",
   "arxiv": "2510.26698",
   "doi": null,
-  "inspire": 3075246
+  "inspire": 3075246,
+  "topics": [
+   "eft",
+   "muon"
+  ]
  },
  {
   "key": "Schnubel:2025ejl",
@@ -187,7 +218,11 @@
   "journal": "JHEP 12 (2025) 167",
   "arxiv": "2509.09618",
   "doi": "10.1007/JHEP12(2025)167",
-  "inspire": 2969022
+  "inspire": 2969022,
+  "topics": [
+   "future",
+   "eft"
+  ]
  },
  {
   "key": "Fontes:2025mps",
@@ -203,7 +238,11 @@
   "journal": "JHEP 11 (2025) 166",
   "arxiv": "2506.23021",
   "doi": "10.1007/JHEP11(2025)166",
-  "inspire": 2940274
+  "inspire": 2940274,
+  "topics": [
+   "eft",
+   "muon"
+  ]
  },
  {
   "key": "FCC:2025lpp",
@@ -218,7 +257,10 @@
   "journal": "Eur. Phys. J. C 85 (2025) 1468",
   "arxiv": "2505.00272",
   "doi": "10.1140/epjc/s10052-025-15077-x",
-  "inspire": 2917350
+  "inspire": 2917350,
+  "topics": [
+   "future"
+  ]
  },
  {
   "key": "FCC:2025uan",
@@ -233,7 +275,10 @@
   "journal": "Eur. Phys. J. ST 234 (2025) 5713",
   "arxiv": "2505.00274",
   "doi": "10.1140/epjs/s11734-025-01967-4",
-  "inspire": 2917996
+  "inspire": 2917996,
+  "topics": [
+   "future"
+  ]
  },
  {
   "key": "FCC:2025jtd",
@@ -248,7 +293,10 @@
   "journal": "Eur. Phys. J. ST 234 (2025) 5113",
   "arxiv": "2505.00273",
   "doi": "10.1140/epjs/s11734-025-01958-5",
-  "inspire": 2918004
+  "inspire": 2918004,
+  "topics": [
+   "future"
+  ]
  },
  {
   "key": "Abidi:2025mdw",
@@ -263,7 +311,10 @@
   "journal": "Phys. Rev. D 112 (2025) 052002",
   "arxiv": "2504.11103",
   "doi": "10.1103/m2zr-26yf",
-  "inspire": 2912144
+  "inspire": 2912144,
+  "topics": [
+   "future"
+  ]
  },
  {
   "key": "Gessner:2025acq",
@@ -278,7 +329,10 @@
   "journal": "",
   "arxiv": "2503.20214",
   "doi": null,
-  "inspire": 2904424
+  "inspire": 2904424,
+  "topics": [
+   "future"
+  ]
  },
  {
   "key": "LinearColliderVision:2025hlt",
@@ -293,7 +347,10 @@
   "journal": "Eur. Phys. J. ST 235 (2026) 1641",
   "arxiv": "2503.19983",
   "doi": "10.1140/epjs/s11734-026-02153-w",
-  "inspire": 2904473
+  "inspire": 2904473,
+  "topics": [
+   "future"
+  ]
  },
  {
   "key": "Jaskiewicz:2024xkd",
@@ -311,7 +368,10 @@
   "journal": "JHEP 09 (2025) 015",
   "arxiv": "2501.00587",
   "doi": "10.1007/JHEP09(2025)015",
-  "inspire": 2864415
+  "inspire": 2864415,
+  "topics": [
+   "collider"
+  ]
  },
  {
   "key": "Fontes:2024yvw",
@@ -327,7 +387,11 @@
   "journal": "JHEP 05 (2025) 171",
   "arxiv": "2412.05702",
   "doi": "10.1007/JHEP05(2025)171",
-  "inspire": 2857319
+  "inspire": 2857319,
+  "topics": [
+   "eft",
+   "muon"
+  ]
  },
  {
   "key": "Asteriadis:2024xts",
@@ -345,7 +409,10 @@
   "journal": "JHEP 02 (2025) 162",
   "arxiv": "2409.11466",
   "doi": "10.1007/JHEP02(2025)162",
-  "inspire": 2829748
+  "inspire": 2829748,
+  "topics": [
+   "future"
+  ]
  },
  {
   "key": "Schoenleber:2024ihr",
@@ -361,7 +428,10 @@
   "journal": "JHEP 11 (2024) 031",
   "arxiv": "2407.09263",
   "doi": "10.1007/JHEP11(2024)031",
-  "inspire": 2807387
+  "inspire": 2807387,
+  "topics": [
+   "eft"
+  ]
  },
  {
   "key": "Asteriadis:2024xuk",
@@ -379,7 +449,10 @@
   "journal": "Phys. Rev. Lett. 133 (2024) 231801",
   "arxiv": "2406.03557",
   "doi": "10.1103/PhysRevLett.133.231801",
-  "inspire": 2856519
+  "inspire": 2856519,
+  "topics": [
+   "future"
+  ]
  },
  {
   "key": "Barata:2024nqo",
@@ -395,7 +468,10 @@
   "journal": "Phys. Rev. D 110 (2024) L031501",
   "arxiv": "2401.04164",
   "doi": "10.1103/PhysRevD.110.L031501",
-  "inspire": 2744900
+  "inspire": 2744900,
+  "topics": [
+   "collider"
+  ]
  },
  {
   "key": "Barata:2023bhh",
@@ -413,7 +489,10 @@
   "journal": "JHEP 11 (2024) 060",
   "arxiv": "2312.12527",
   "doi": "10.1007/JHEP11(2024)060",
-  "inspire": 2739173
+  "inspire": 2739173,
+  "topics": [
+   "collider"
+  ]
  },
  {
   "key": "Hurth:2023eqt",
@@ -429,7 +508,11 @@
   "journal": "PoS FPCP2023 006",
   "arxiv": "2312.10450",
   "doi": "10.22323/1.445.0006",
-  "inspire": 2723603
+  "inspire": 2723603,
+  "topics": [
+   "eft",
+   "flavor"
+  ]
  },
  {
   "key": "Hurth:2023paz",
@@ -445,7 +528,11 @@
   "journal": "Nucl. Phys. B 991 (2023) 116200",
   "arxiv": "2301.01739",
   "doi": "10.1016/j.nuclphysb.2023.116200",
-  "inspire": 2620311
+  "inspire": 2620311,
+  "topics": [
+   "eft",
+   "flavor"
+  ]
  },
  {
   "key": "Davoudiasl:2022gdg",
@@ -461,7 +548,10 @@
   "journal": "Phys. Rev. Lett. 130 (2023) 181802",
   "arxiv": "2210.14959",
   "doi": "10.1103/PhysRevLett.130.181802",
-  "inspire": 2172177
+  "inspire": 2172177,
+  "topics": [
+   "muon"
+  ]
  },
  {
   "key": "Beneke:2022pue",
@@ -478,7 +568,10 @@
   "journal": "",
   "arxiv": "2210.09336",
   "doi": "10.1007/978-981-19-3079-9_4-1",
-  "inspire": 2166806
+  "inspire": 2166806,
+  "topics": [
+   "eft"
+  ]
  },
  {
   "key": "Baumgart:2022yty",
@@ -493,7 +586,10 @@
   "journal": "",
   "arxiv": "2210.03199",
   "doi": null,
-  "inspire": 2162553
+  "inspire": 2162553,
+  "topics": [
+   "eft"
+  ]
  },
  {
   "key": "Maltoni:2022bqs",
@@ -508,7 +604,10 @@
   "journal": "",
   "arxiv": "2210.02591",
   "doi": "10.2172/1898811",
-  "inspire": 2161664
+  "inspire": 2161664,
+  "topics": [
+   "collider"
+  ]
  },
  {
   "key": "Boughezal:2022cbl",
@@ -523,7 +622,10 @@
   "journal": "",
   "arxiv": "2209.10639",
   "doi": null,
-  "inspire": 2155213
+  "inspire": 2155213,
+  "topics": [
+   "collider"
+  ]
  },
  {
   "key": "Baglio:2022wzu",
@@ -541,7 +643,10 @@
   "journal": "JHEP 12 (2022) 066",
   "arxiv": "2209.06138",
   "doi": "10.1007/JHEP12(2022)066",
-  "inspire": 2151031
+  "inspire": 2151031,
+  "topics": [
+   "collider"
+  ]
  },
  {
   "key": "Karshenboim:2022pod",
@@ -561,7 +666,10 @@
   "journal": "Phys. Part. Nucl. 53 (2022) 773",
   "arxiv": null,
   "doi": "10.1134/S1063779622040074",
-  "inspire": 2139732
+  "inspire": 2139732,
+  "topics": [
+   "bound"
+  ]
  },
  {
   "key": "Beneke:2022zkz",
@@ -582,7 +690,10 @@
   "journal": "PoS LL2022 (2022) 068",
   "arxiv": "2207.14199",
   "doi": "10.22323/1.416.0068",
-  "inspire": 2127426
+  "inspire": 2127426,
+  "topics": [
+   "eft"
+  ]
  },
  {
   "key": "Abreu:2022zgo",
@@ -601,7 +712,10 @@
   "journal": "JHEP 04 (2023) 127",
   "arxiv": "2207.07037",
   "doi": "10.1007/JHEP04(2023)127",
-  "inspire": 2112455
+  "inspire": 2112455,
+  "topics": [
+   "collider"
+  ]
  },
  {
   "key": "Beneke:2022obx",
@@ -622,7 +736,10 @@
   "journal": "JHEP 07 (2022) 144",
   "arxiv": "2205.04479",
   "doi": "10.1007/JHEP07(2022)144",
-  "inspire": 2079393
+  "inspire": 2079393,
+  "topics": [
+   "eft"
+  ]
  },
  {
   "key": "Davoudiasl:2022kdq",
@@ -639,7 +756,10 @@
   "journal": "Phys. Rev. Lett. 129 (2022) 161802",
   "arxiv": "2204.09694",
   "doi": "10.1103/PhysRevLett.129.161802",
-  "inspire": 2164926
+  "inspire": 2164926,
+  "topics": [
+   "other"
+  ]
  },
  {
   "key": "Abreu:2022sdc",
@@ -657,7 +777,10 @@
   "journal": "JHEP 08 (2022) 268",
   "arxiv": "2204.02987",
   "doi": "10.1007/JHEP08(2022)268",
-  "inspire": 2064338
+  "inspire": 2064338,
+  "topics": [
+   "collider"
+  ]
  },
  {
   "key": "vanBeekveld:2022blq",
@@ -672,7 +795,12 @@
   "journal": "",
   "arxiv": "2203.07907",
   "doi": null,
-  "inspire": 2052538
+  "inspire": 2052538,
+  "topics": [
+   "collider",
+   "future",
+   "eft"
+  ]
  },
  {
   "key": "Baumgart:2022vwr",
@@ -687,7 +815,11 @@
   "journal": "",
   "arxiv": "2203.08204",
   "doi": null,
-  "inspire": 2053432
+  "inspire": 2053432,
+  "topics": [
+   "eft",
+   "other"
+  ]
  },
  {
   "key": "Mu2e-II:2022blh",
@@ -702,7 +834,10 @@
   "journal": "",
   "arxiv": "2203.07569",
   "doi": null,
-  "inspire": 2052525
+  "inspire": 2052525,
+  "topics": [
+   "muon"
+  ]
  },
  {
   "key": "Heeck:2022wer",
@@ -719,7 +854,10 @@
   "journal": "Nucl. Phys. B 980 (2022) 115833",
   "arxiv": "2203.00702",
   "doi": "10.1016/j.nuclphysb.2022.115833",
-  "inspire": 2043485
+  "inspire": 2043485,
+  "topics": [
+   "muon"
+  ]
  },
  {
   "key": "Beneke:2021aip",
@@ -736,7 +874,10 @@
   "journal": "JHEP 03 (2022) 080",
   "arxiv": "2112.04983",
   "doi": "10.1007/JHEP03(2022)080",
-  "inspire": 1986842
+  "inspire": 1986842,
+  "topics": [
+   "eft"
+  ]
  },
  {
   "key": "Heeck:2021adh",
@@ -753,7 +894,10 @@
   "journal": "Phys. Rev. D 105 (2022) 053006",
   "arxiv": "2110.14667",
   "doi": "10.1103/PhysRevD.105.053006",
-  "inspire": 1954854
+  "inspire": 1954854,
+  "topics": [
+   "muon"
+  ]
  },
  {
   "key": "Beneke:2021umj",
@@ -770,7 +914,10 @@
   "journal": "JHEP 03 (2022) 199",
   "arxiv": "2110.02969",
   "doi": "10.1007/JHEP03(2022)199",
-  "inspire": 1940005
+  "inspire": 1940005,
+  "topics": [
+   "eft"
+  ]
  },
  {
   "key": "Duhr:2021mfd",
@@ -788,7 +935,10 @@
   "journal": "JHEP 09 (2021) 122",
   "arxiv": "2106.04585",
   "doi": "10.1007/JHEP09(2021)122",
-  "inspire": 1867838
+  "inspire": 1867838,
+  "topics": [
+   "collider"
+  ]
  },
  {
   "key": "Beneke:2020vff",
@@ -805,7 +955,10 @@
   "journal": "JHEP 02 (2021) 020",
   "arxiv": "2009.00640",
   "doi": "10.1007/JHEP02(2021)020",
-  "inspire": 1814611
+  "inspire": 1814611,
+  "topics": [
+   "other"
+  ]
  },
  {
   "key": "Czarnecki:2020kzi",
@@ -822,7 +975,10 @@
   "journal": "Phys. Rev. A 102 (2020) 050801",
   "arxiv": "2008.07550",
   "doi": "10.1103/PhysRevA.102.050801",
-  "inspire": 1812100
+  "inspire": 1812100,
+  "topics": [
+   "bound"
+  ]
  },
  {
   "key": "Beneke:2020ibj",
@@ -842,7 +998,10 @@
   "journal": "JHEP 10 (2020) 196",
   "arxiv": "2008.04943",
   "doi": "10.1007/JHEP10(2020)196",
-  "inspire": 1811435
+  "inspire": 1811435,
+  "topics": [
+   "eft"
+  ]
  },
  {
   "key": "Beneke:2019mua",
@@ -862,7 +1021,11 @@
   "journal": "JHEP 01 (2020) 094",
   "arxiv": "1910.12685",
   "doi": "10.1007/JHEP01(2020)094",
-  "inspire": 1761491
+  "inspire": 1761491,
+  "topics": [
+   "collider",
+   "eft"
+  ]
  },
  {
   "key": "Beneke:2019qaa",
@@ -879,7 +1042,10 @@
   "journal": "Phys. Lett. B 800 (2020) 135112",
   "arxiv": "1909.04584",
   "doi": "10.1016/j.physletb.2019.135112",
-  "inspire": 1753417
+  "inspire": 1753417,
+  "topics": [
+   "other"
+  ]
  },
  {
   "key": "Szafron:2019tho",
@@ -898,7 +1064,10 @@
   "journal": "Phys. Rev. A 100 (2019) 032507",
   "arxiv": "1909.04116",
   "doi": "10.1103/PhysRevA.100.032507",
-  "inspire": 1753408
+  "inspire": 1753408,
+  "topics": [
+   "bound"
+  ]
  },
  {
   "key": "Beneke:2019slt",
@@ -915,7 +1084,11 @@
   "journal": "JHEP 10 (2019) 232",
   "arxiv": "1908.07011",
   "doi": "10.1007/JHEP10(2019)232",
-  "inspire": 1750326
+  "inspire": 1750326,
+  "topics": [
+   "eft",
+   "flavor"
+  ]
  },
  {
   "key": "Beneke:2019kgv",
@@ -933,7 +1106,10 @@
   "journal": "JHEP 09 (2019) 101",
   "arxiv": "1907.05463",
   "doi": "10.1007/JHEP09(2019)101",
-  "inspire": 1743785
+  "inspire": 1743785,
+  "topics": [
+   "eft"
+  ]
  },
  {
   "key": "Karshenboim:2019iuq",
@@ -952,7 +1128,10 @@
   "journal": "Phys. Lett. B 795 (2019) 432",
   "arxiv": "1906.11105",
   "doi": "10.1016/j.physletb.2019.06.023",
-  "inspire": 1741456
+  "inspire": 1741456,
+  "topics": [
+   "bound"
+  ]
  },
  {
   "key": "Proceedings:2019vxr",
@@ -967,7 +1146,10 @@
   "journal": "",
   "arxiv": "1905.05078",
   "doi": "10.23731/CYRM-2020-003",
-  "inspire": 1734438
+  "inspire": 1734438,
+  "topics": [
+   "future"
+  ]
  },
  {
   "key": "Bobeth:2019sfp",
@@ -983,7 +1165,11 @@
   "journal": "CERN Yellow Rep. Monogr. 3 (2020) 107",
   "arxiv": null,
   "doi": "10.23731/CYRM-2020-003.107",
-  "inspire": 1737376
+  "inspire": 1737376,
+  "topics": [
+   "eft",
+   "flavor"
+  ]
  },
  {
   "key": "Korzinin:2018tnx",
@@ -1002,7 +1188,10 @@
   "journal": "Phys. Rev. A 98 (2018) 062519",
   "arxiv": "1812.09159",
   "doi": "10.1103/PhysRevA.98.062519",
-  "inspire": 1711185
+  "inspire": 1711185,
+  "topics": [
+   "bound"
+  ]
  },
  {
   "key": "Beneke:2018gvs",
@@ -1023,7 +1212,11 @@
   "journal": "JHEP 03 (2019) 043",
   "arxiv": "1809.10631",
   "doi": "10.1007/JHEP03(2019)043",
-  "inspire": 1695861
+  "inspire": 1695861,
+  "topics": [
+   "collider",
+   "eft"
+  ]
  },
  {
   "key": "Beneke:2018rbh",
@@ -1041,7 +1234,10 @@
   "journal": "JHEP 11 (2018) 112",
   "arxiv": "1808.04742",
   "doi": "10.1007/JHEP11(2018)112",
-  "inspire": 1687213
+  "inspire": 1687213,
+  "topics": [
+   "eft"
+  ]
  },
  {
   "key": "Beneke:2017mmf",
@@ -1059,7 +1255,10 @@
   "journal": "PoS RADCOR2017 (2017) 048",
   "arxiv": "1712.07462",
   "doi": "10.22323/1.290.0048",
-  "inspire": 1644393
+  "inspire": 1644393,
+  "topics": [
+   "eft"
+  ]
  },
  {
   "key": "Beneke:2017ztn",
@@ -1077,7 +1276,10 @@
   "journal": "JHEP 03 (2018) 001",
   "arxiv": "1712.04416",
   "doi": "10.1007/JHEP03(2018)001",
-  "inspire": 1642745
+  "inspire": 1642745,
+  "topics": [
+   "eft"
+  ]
  },
  {
   "key": "Czarnecki:2017kva",
@@ -1095,7 +1297,10 @@
   "journal": "Phys. Rev. Lett. 120 (2018) 043203",
   "arxiv": "1711.00190",
   "doi": "10.1103/PhysRevLett.120.043203",
-  "inspire": 1633857
+  "inspire": 1633857,
+  "topics": [
+   "bound"
+  ]
  },
  {
   "key": "Beneke:2017vpq",
@@ -1112,7 +1317,11 @@
   "journal": "Phys. Rev. Lett. 120 (2018) 011801",
   "arxiv": "1708.09152",
   "doi": "10.1103/PhysRevLett.120.011801",
-  "inspire": 1620709
+  "inspire": 1620709,
+  "topics": [
+   "eft",
+   "flavor"
+  ]
  },
  {
   "key": "Szafron:2017guu",
@@ -1127,7 +1336,10 @@
   "journal": "Acta Phys. Polon. B 48 (2017) 2183",
   "arxiv": null,
   "doi": "10.5506/APhysPolB.48.2183",
-  "inspire": 1668761
+  "inspire": 1668761,
+  "topics": [
+   "bound"
+  ]
  },
  {
   "key": "Czarnecki:2016lzl",
@@ -1143,7 +1355,10 @@
   "journal": "Phys. Rev. A 94 (2016) 060501",
   "arxiv": "1611.04875",
   "doi": "10.1103/PhysRevA.94.060501",
-  "inspire": 1498113
+  "inspire": 1498113,
+  "topics": [
+   "bound"
+  ]
  },
  {
   "key": "Szafron:2016cbv",
@@ -1159,7 +1374,10 @@
   "journal": "Phys. Rev. D 94 (2016) 051301",
   "arxiv": "1608.05447",
   "doi": "10.1103/PhysRevD.94.051301",
-  "inspire": 1482652
+  "inspire": 1482652,
+  "topics": [
+   "muon"
+  ]
  },
  {
   "key": "Contino:2016spe",
@@ -1174,7 +1392,11 @@
   "journal": "CERN Yellow Rep. (2017) 255",
   "arxiv": "1606.09408",
   "doi": "10.23731/CYRM-2017-003.255",
-  "inspire": 1473190
+  "inspire": 1473190,
+  "topics": [
+   "collider",
+   "future"
+  ]
  },
  {
   "key": "Golling:2016gvc",
@@ -1189,7 +1411,11 @@
   "journal": "CERN Yellow Rep. (2017) 441",
   "arxiv": "1606.00947",
   "doi": "10.23731/CYRM-2017-003.441",
-  "inspire": 1467223
+  "inspire": 1467223,
+  "topics": [
+   "collider",
+   "future"
+  ]
  },
  {
   "key": "Czarnecki:2016xbs",
@@ -1205,7 +1431,10 @@
   "journal": "J. Univ. Sci. Tech. China 46 (2016) 407",
   "arxiv": null,
   "doi": "10.3969/j.issn.0253-2778.2016.05.008",
-  "inspire": 1519547
+  "inspire": 1519547,
+  "topics": [
+   "muon"
+  ]
  },
  {
   "key": "Gluza:2016qqv",
@@ -1222,7 +1451,10 @@
   "journal": "Phys. Rev. D 93 (2016) 113017",
   "arxiv": "1604.01388",
   "doi": "10.1103/PhysRevD.93.113017",
-  "inspire": 1442385
+  "inspire": 1442385,
+  "topics": [
+   "other"
+  ]
  },
  {
   "key": "Szafron:2015mxa",
@@ -1238,7 +1470,10 @@
   "journal": "Phys. Rev. D 92 (2015) 053004",
   "arxiv": "1506.00975",
   "doi": "10.1103/PhysRevD.92.053004",
-  "inspire": 1374242
+  "inspire": 1374242,
+  "topics": [
+   "muon"
+  ]
  },
  {
   "key": "Szafron:2015kja",
@@ -1254,7 +1489,10 @@
   "journal": "Phys. Lett. B 753 (2016) 61",
   "arxiv": "1505.05237",
   "doi": "10.1016/j.physletb.2015.12.008",
-  "inspire": 1371848
+  "inspire": 1371848,
+  "topics": [
+   "muon"
+  ]
  },
  {
   "key": "Bambhaniya:2015wna",
@@ -1273,7 +1511,10 @@
   "journal": "Phys. Rev. D 92 (2015) 015016",
   "arxiv": "1504.03999",
   "doi": "10.1103/PhysRevD.92.015016",
-  "inspire": 1359796
+  "inspire": 1359796,
+  "topics": [
+   "other"
+  ]
  },
  {
   "key": "Szafron:2015wbm",
@@ -1288,7 +1529,10 @@
   "journal": "Acta Phys. Polon. B 46 (2015) 2279",
   "arxiv": null,
   "doi": "10.5506/APhysPolB.46.2279",
-  "inspire": 1408032
+  "inspire": 1408032,
+  "topics": [
+   "muon"
+  ]
  },
  {
   "key": "Czarnecki:2014cxa",
@@ -1307,7 +1551,10 @@
   "journal": "Phys. Rev. D 90 (2014) 093002",
   "arxiv": "1406.3575",
   "doi": "10.1103/PhysRevD.90.093002",
-  "inspire": 1300548
+  "inspire": 1300548,
+  "topics": [
+   "muon"
+  ]
  },
  {
   "key": "Caola:2014daa",
@@ -1326,7 +1573,10 @@
   "journal": "Phys. Rev. D 90 (2014) 053004",
   "arxiv": "1403.3386",
   "doi": "10.1103/PhysRevD.90.053004",
-  "inspire": 1285755
+  "inspire": 1285755,
+  "topics": [
+   "muon"
+  ]
  },
  {
   "key": "Bambhaniya:2013wza",
@@ -1345,7 +1595,10 @@
   "journal": "JHEP 05 (2014) 033",
   "arxiv": "1311.4144",
   "doi": "10.1007/JHEP05(2014)033",
-  "inspire": 1264792
+  "inspire": 1264792,
+  "topics": [
+   "other"
+  ]
  },
  {
   "key": "Szafron:2013wja",
@@ -1360,7 +1613,10 @@
   "journal": "Acta Phys. Polon. B 44 (2013) 2289",
   "arxiv": null,
   "doi": "10.5506/APhysPolB.44.2289",
-  "inspire": 1267756
+  "inspire": 1267756,
+  "topics": [
+   "muon"
+  ]
  },
  {
   "key": "Szafron:2012mi",
@@ -1376,7 +1632,10 @@
   "journal": "Phys. Lett. B 718 (2012) 113",
   "arxiv": "1210.2996",
   "doi": "10.1016/j.physletb.2012.10.017",
-  "inspire": 1190203
+  "inspire": 1190203,
+  "topics": [
+   "other"
+  ]
  },
  {
   "key": "Chakrabortty:2012pp",
@@ -1394,7 +1653,10 @@
   "journal": "JHEP 07 (2012) 038",
   "arxiv": "1204.0736",
   "doi": "10.1007/JHEP07(2012)038",
-  "inspire": 1102920
+  "inspire": 1102920,
+  "topics": [
+   "other"
+  ]
  },
  {
   "key": "Szafron:2012vwa",
@@ -1409,7 +1671,10 @@
   "journal": "",
   "arxiv": null,
   "doi": null,
-  "inspire": 1322173
+  "inspire": 1322173,
+  "topics": [
+   "other"
+  ]
  },
  {
   "key": "Gluza:2011nm",
@@ -1425,7 +1690,10 @@
   "journal": "Phys. Rev. D 85 (2012) 047701",
   "arxiv": "1111.7278",
   "doi": "10.1103/PhysRevD.85.047701",
-  "inspire": 1079444
+  "inspire": 1079444,
+  "topics": [
+   "other"
+  ]
  },
  {
   "key": "Jegerlehner:2011ti",
@@ -1441,7 +1709,10 @@
   "journal": "Eur. Phys. J. C 71 (2011) 1632",
   "arxiv": "1101.2872",
   "doi": "10.1140/epjc/s10052-011-1632-3",
-  "inspire": 884306
+  "inspire": 884306,
+  "topics": [
+   "other"
+  ]
  },
  {
   "key": "Szafron:2011zz",
@@ -1457,7 +1728,10 @@
   "journal": "Acta Phys. Polon. B 42 (2011) 2501",
   "arxiv": null,
   "doi": "10.5506/APhysPolB.42.2501",
-  "inspire": 1112403
+  "inspire": 1112403,
+  "topics": [
+   "other"
+  ]
  },
  {
   "key": "Szafron:2011bfa",
@@ -1473,7 +1747,10 @@
   "journal": "PoS RADCOR2011 (2011) 035",
   "arxiv": null,
   "doi": "10.22323/1.145.0035",
-  "inspire": 1221663
+  "inspire": 1221663,
+  "topics": [
+   "other"
+  ]
  },
  {
   "key": "Ochman:2010nv",
@@ -1490,7 +1767,10 @@
   "journal": "Nucl. Phys. B Proc. Suppl. 217 (2011) 347",
   "arxiv": "1012.4123",
   "doi": "10.1016/j.nuclphysbps.2011.04.135",
-  "inspire": 881856
+  "inspire": 881856,
+  "topics": [
+   "other"
+  ]
  },
  {
   "key": "Szafron:2010fu",
@@ -1506,7 +1786,10 @@
   "journal": "",
   "arxiv": "1010.6034",
   "doi": null,
-  "inspire": 874719
+  "inspire": 874719,
+  "topics": [
+   "other"
+  ]
  },
  {
   "key": "Szafron:2010zz",
@@ -1522,7 +1805,10 @@
   "journal": "Prog. Part. Nucl. Phys. 64 (2010) 210",
   "arxiv": null,
   "doi": "10.1016/j.ppnp.2009.12.012",
-  "inspire": 853517
+  "inspire": 853517,
+  "topics": [
+   "other"
+  ]
  },
  {
   "key": "delAguila:2009vv",
@@ -1541,7 +1827,10 @@
   "journal": "Phys. Lett. B 683 (2010) 282",
   "arxiv": "0911.3158",
   "doi": "10.1016/j.physletb.2009.12.044",
-  "inspire": 837107
+  "inspire": 837107,
+  "topics": [
+   "other"
+  ]
  },
  {
   "key": "Szafron:2009zz",
@@ -1557,7 +1846,10 @@
   "journal": "Acta Phys. Polon. B 40 (2009) 3041",
   "arxiv": null,
   "doi": null,
-  "inspire": 844413
+  "inspire": 844413,
+  "topics": [
+   "other"
+  ]
  },
  {
   "key": "Ochman:2007vn",
@@ -1574,6 +1866,9 @@
   "journal": "J. Phys. G 35 (2008) 065003",
   "arxiv": "0707.4089",
   "doi": "10.1088/0954-3899/35/6/065003",
-  "inspire": 756801
+  "inspire": 756801,
+  "topics": [
+   "other"
+  ]
  }
 ]

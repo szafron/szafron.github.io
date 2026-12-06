@@ -3,7 +3,8 @@
 
     python3 tools/update_publications.py && python3 tools/build.py
 
-Entries already in the file keep their category and their hand-corrected title.
+Entries already in the file keep their category, their hand-corrected title and
+their topics (the areas of the energy scale on the home page).
 A new entry is classified by a simple rule (see `classify`); a new title that
 contains TeX or MathML is reported so that it can be corrected by hand in the
 JSON file.
@@ -81,12 +82,15 @@ def main():
         entry = dict(key=key, cat=prev["cat"] if prev else classify(m.get("document_type", []), n), title=title,
                      authors=authors, n_authors=n, date=date, year=int(date[:4]) if date else None,
                      journal=journal_ref(m), arxiv=(m.get("arxiv_eprints") or [{}])[0].get("value"),
-                     doi=(m.get("dois") or [{}])[0].get("value"), inspire=m["control_number"])
+                     doi=(m.get("dois") or [{}])[0].get("value"), inspire=m["control_number"],
+                     topics=prev.get("topics", []) if prev else [])
         out.append(entry)
         if not prev:
             new.append(entry)
     json.dump(out, open(PATH, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     print(f"{len(out)} records, {len(new)} new")
+    if new:
+        print("Give each new entry its topics (bound, muon, flavor, collider, future, eft, other) in the JSON file.")
     for e in new:
         flag = "  <-- fix the mathematics in this title by hand" if re.search(r"[$\\]|<math", e["title"]) else ""
         print(f"  [{e['cat']}] {e['key']}: {e['title']}{flag}")

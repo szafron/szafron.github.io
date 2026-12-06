@@ -35,3 +35,37 @@
   if (search) search.addEventListener("input", apply);
   apply();
 })();
+
+/* Energy scale on the home page: a band lists the papers of that area. */
+(function () {
+  "use strict";
+  var panels = Array.prototype.slice.call(document.querySelectorAll("[data-area]"));
+  if (!panels.length) return;
+  var controls = Array.prototype.slice.call(document.querySelectorAll("[data-topic]"));
+  var current = null;
+
+  function select(topic, scroll) {
+    current = topic === current ? null : topic;
+    panels.forEach(function (p) { p.hidden = p.dataset.area !== current; });
+    controls.forEach(function (c) {
+      var on = c.dataset.topic === current;
+      c.setAttribute("aria-pressed", on ? "true" : "false");
+      c.classList.toggle("on", on);
+    });
+    if (current && scroll) {
+      // bring the head of the list into view, keeping the scale on screen where possible
+      var top = document.querySelector('[data-area="' + current + '"]').getBoundingClientRect().top;
+      var limit = window.innerHeight * 0.55;
+      if (top > limit || top < 0) {
+        var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        window.scrollBy({ top: top - limit, behavior: calm ? "auto" : "smooth" });
+      }
+    }
+  }
+  controls.forEach(function (c) {
+    c.addEventListener("click", function (e) { e.preventDefault(); select(c.dataset.topic, true); });
+    c.addEventListener("keydown", function (e) {
+      if (e.key === " ") { e.preventDefault(); select(c.dataset.topic, true); }
+    });
+  });
+})();

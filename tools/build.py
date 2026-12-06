@@ -298,26 +298,11 @@ def d_muon():
     s += f'<path class="d-coll" stroke-width="2.4" d="M{x1},{yb} L{x1},{yb - 62}"/>'
     for e, t in ((0, "0"), (52.8, "m<tspan dy='4' font-size='11'>μ</tspan><tspan dy='-4'>​</tspan>/2"), (105, "m<tspan dy='4' font-size='11'>μ</tspan><tspan dy='-4'>​</tspan>")):
         s += f'<path class="d-thin" d="M{X(e):.1f},{yb} L{X(e):.1f},{yb + 5}"/>' + label(round(X(e), 1), yb + 22, t, "d-t")
-    s += label(170, 212, "electron energy", "d-s")
+    s += label(172, 226, "electron energy", "d-s")
     s += label(X(52) + 34, Y(0.9), "decay in orbit", "d-s", "start")
     s += label(x1 - 8, yb - 70, "conversion", "d-s d-tc", "end") + label(x1 - 8, yb - 55, "signal", "d-s d-tc", "end")
     s += f'<path class="d-thin" d="M{X(84):.1f},{Y(0.06):.1f} L{X(80):.1f},{Y(0.3):.1f}"/>' + label(X(80), Y(0.34), "tail", "d-s")
-    return svg(s, "Sketch of the electron energy spectrum from the decay of a bound muon, with the conversion signal at the endpoint")
-
-
-def d_bound():
-    s = label(92, 30, "Dirac theory", "d-s") + label(252, 30, "with QED corrections", "d-s")
-    s += '<path class="d-ink" d="M40,66 L144,66 M40,150 L144,150"/>'
-    s += '<path class="d-ink" d="M200,66 L304,66 M200,138 L304,138"/><path class="d-soft" d="M200,164 L304,164"/>'
-    s += '<path class="d-thin" stroke-dasharray="2 4" d="M144,66 L200,66 M144,150 L200,138 M144,150 L200,164"/>'
-    s += label(36, 60, "2P<tspan dy='4' font-size='11'>3/2</tspan><tspan dy='-4'>​</tspan>", "d-t", "start").replace('x="36"', 'x="40"')
-    s += label(40, 144, "2S<tspan dy='4' font-size='11'>1/2</tspan><tspan dy='-4'>​</tspan>, 2P<tspan dy='4' font-size='11'>1/2</tspan><tspan dy='-4'>​</tspan>", "d-t", "start")
-    s += label(200, 60, "2P<tspan dy='4' font-size='11'>3/2</tspan><tspan dy='-4'>​</tspan>", "d-t", "start")
-    s += label(200, 132, "2S<tspan dy='4' font-size='11'>1/2</tspan><tspan dy='-4'>​</tspan>", "d-t", "start")
-    s += label(200, 184, "2P<tspan dy='4' font-size='11'>1/2</tspan><tspan dy='-4'>​</tspan>", "d-t", "start")
-    s += '<path class="d-soft" stroke-width="1.4" d="M316,140 L316,162 M312,145 L316,139 L320,145 M312,157 L316,163 L320,157"/>'
-    s += label(252, 206, "Lamb shift, 1058 MHz", "d-s d-ts")
-    return svg(s, "The n = 2 levels of hydrogen: degenerate in Dirac theory, split by the Lamb shift once QED corrections are included")
+    return svg(s, "Sketch of the electron energy spectrum from the decay of a bound muon, with the conversion signal at the endpoint", h=238)
 
 
 def d_future():
@@ -343,24 +328,52 @@ def d_qis():
 
 
 # ------------------------------------------------------------- energy scale
+# topic -> (name shown, section of the research page)
+AREAS = {
+    "bound": ("Bound-state QED", "qed"),
+    "muon": ("Muon physics", "qed"),
+    "flavor": ("Flavor physics", "qed"),
+    "collider": ("Higgs and collider physics", "colliders"),
+    "future": ("Future colliders", "future-colliders"),
+    "eft": ("Effective field theory and factorization", "factorization"),
+    "other": ("Neutrinos, dark matter and other topics", "earlier"),
+}
+
+
+def area_panels():
+    chips, panels = [], []
+    for topic, (name, anchor) in AREAS.items():
+        mine = [p for p in pubs if topic in p.get("topics", [])]
+        chips.append(f'<button class="tab" type="button" data-topic="{topic}" aria-pressed="false">{name}<span>{len(mine)}</span></button>')
+        panels.append(f'''<section class="area" data-area="{topic}" hidden>
+  <div class="head-row"><h3>{name}</h3><a class="more" href="research.html#{anchor}">About this research</a></div>
+  <ul class="pubs">{"".join(pub_item(p) for p in mine)}</ul>
+</section>''')
+    return (f'<div class="tabs areas" role="group" aria-label="Research areas">{"".join(chips)}</div>'
+            f'<div id="area-list" aria-live="polite">{"".join(panels)}</div>')
+
+
 def scale_svg():
     W, H, x0, x1 = 1160, 420, 30, 1130
     def X(lg): return x0 + (x1 - x0) * lg / 14.0
     ya = 292
     s = ""
     # one bracket for the method
-    s += (f'<a class="eft" href="research.html#factorization"><path d="M{X(1)},44 L{X(1)},34 L{X(14)},34 L{X(14)},44"/>'
+    s += (f'<a class="eft" href="research.html#factorization" data-topic="eft" role="button">'
+          f'<rect class="hit" x="{X(1)}" y="2" width="{X(14) - X(1)}" height="44"/>'
+          f'<path d="M{X(1)},44 L{X(1)},34 L{X(14)},34 L{X(14)},44"/>'
           f'<text x="{(X(1) + X(14)) / 2}" y="24" text-anchor="middle">effective field theory</text></a>')
     bands = [  # label, anchor, log10(E/eV) from, to, row
-        ("Bound-state QED", "bound-states", 1.0, 5.708, 0),
-        ("Muon physics", "muons", 5.708, 8.024, 1),
+        ("Bound-state QED", "bound", 1.0, 5.708, 0),
+        ("Muon physics", "muon", 5.708, 8.024, 1),
         ("Flavor physics", "flavor", 8.5, 10.9, 0),
-        ("Higgs and collider physics", "colliders", 10.0, 13.134, 1),
-        ("Future colliders", "future-colliders", 10.96, 14.0, 2),
+        ("Higgs and collider physics", "collider", 10.0, 13.134, 1),
+        ("Future colliders", "future", 10.96, 14.0, 2),
     ]
-    for name, anchor, a, b, row in bands:
+    for name, topic, a, b, row in bands:
+        anchor = AREAS[topic][1]
         y = 62 + row * 60
-        s += (f'<a class="band" href="research.html#{anchor}"><rect x="{X(a):.1f}" y="{y}" width="{X(b) - X(a):.1f}" height="46" rx="23"/>'
+        s += (f'<a class="band" href="research.html#{anchor}" data-topic="{topic}" role="button"><rect x="{X(a):.1f}" y="{y}" width="{X(b) - X(a):.1f}" height="46" rx="23"/>'
               f'<text x="{(X(a) + X(b)) / 2:.1f}" y="{y + 29}" text-anchor="middle">{name}</text></a>')
     s += f'<path class="axis" d="M{X(0)},{ya} L{X(14)},{ya}"/>'
     units = {0: "1 eV", 3: "1 keV", 6: "1 MeV", 9: "1 GeV", 12: "1 TeV"}
@@ -390,40 +403,29 @@ def scale_svg():
 
 # ------------------------------------------------------------------ research
 TOPICS = [
- dict(id="colliders", title="Higgs and precision collider physics", fig=d_collider,
-      cap="Higgs production in gluon fusion. A veto on jets like the one radiated here leaves large logarithms in the cross section.",
+ dict(id="colliders", title="Higgs and precision collider physics", fig=[(d_collider, "Higgs production in gluon fusion. A veto on jets like the one radiated here leaves large logarithms in the cross section.")],
       text="""<p>The LHC experiments measure Higgs-boson cross sections with a precision that is approaching a few percent, and the Standard Model prediction has to be at least as precise for the comparison to mean anything. Many analyses reject events that contain an energetic jet. The veto restricts the radiation that can accompany the Higgs boson, and the perturbative series then contains large logarithms of the ratio of the veto scale to the Higgs mass.</p>
 <p>With S. Abreu, J. R. Gaunt, P. F. Monni and L. Rottoli I have computed the ingredients needed to sum these logarithms at third order: the two-loop soft and beam functions for the transverse momentum of the leading jet, and the three-loop rapidity anomalous dimension. The result is the jet-vetoed Higgs cross section at N<sup>3</sup>LL accuracy, matched to the fixed-order calculation.</p>
 <p>I have also worked on inclusive cross sections at N<sup>3</sup>LO, on Bayesian estimates of the uncertainty from missing higher orders, and on the dependence of Higgs-pair production on the renormalization scheme chosen for the top-quark mass.</p>""",
       keys=["Abreu:2026vuh", "Abreu:2026oxj", "DelPio:2026cld", "Baglio:2022wzu", "Duhr:2021mfd"]),
- dict(id="factorization", title="Factorization beyond leading power", fig=d_nlp,
-      cap="The Drell–Yan process near threshold. Only soft radiation can accompany the lepton pair.",
+ dict(id="factorization", title="Factorization beyond leading power", fig=[(d_nlp, "The Drell–Yan process near threshold. Only soft radiation can accompany the lepton pair.")],
       text="""<p>A factorization theorem writes a cross section as a product of functions that each depend on a single energy scale. Each function obeys a renormalization-group equation, and solving these equations sums the large logarithms of the scale ratios to all orders in the coupling. At leading power in the expansion around a kinematic limit this program is well understood.</p>
 <p>The first power correction resists the same treatment. Its factorization formula contains convolutions over the momentum fraction of a soft or collinear parton, and these convolutions diverge at their endpoints. I develop soft-collinear effective theory at subleading power to deal with this problem. With M. Beneke, M. Garny and J. Wang I constructed the basis of subleading-power operators and computed their anomalous dimensions. Together with further collaborators we then summed the leading logarithms at next-to-leading power for the Drell–Yan process and for Higgs production near threshold, and derived endpoint factorization for deep-inelastic scattering and for thrust.</p>
 <p>The same methods apply outside QCD. In soft-collinear gravity the soft graviton theorem follows from an emergent soft gauge symmetry of the effective Lagrangian.</p>""",
       keys=["Beneke:2026miy", "Beneke:2022obx", "Beneke:2018gvs", "Beneke:2017ztn", "Hurth:2023paz", "Beneke:2021umj"]),
- dict(id="flavor", title="QED corrections in flavor physics", fig=d_flavor,
-      cap="A photon exchanged between the spectator quark and a muon probes the structure of the B meson.",
-      text="""<p>The rare decay B<sub>s</sub> → μ<sup>+</sup>μ<sup>−</sup> is one of the cleanest tests of the Standard Model in flavor physics. Without electromagnetism the strong interaction enters only through a single number, the decay constant of the B meson, which lattice QCD supplies with a precision better than one percent.</p>
-<p>A photon exchanged between the muons and the spectator quark changes this picture. It probes the meson at light-like separation, the annihilation is no longer local, and the correction is enhanced by a power of the ratio of the b-quark mass to the QCD scale. M. Beneke, C. Bobeth and I found this effect in 2017. It changes the decay rate by about one percent, comparable to the non-parametric theoretical uncertainty previously assigned to the prediction. We later summed its leading logarithms within soft-collinear effective theory.</p>""",
-      keys=["Beneke:2017vpq", "Beneke:2019slt"]),
- dict(id="muons", title="Muon decay and charged-lepton flavor violation", fig=d_muon,
-      cap="Electron spectrum from a muon bound in an atom (sketch; the tail is not to scale).",
-      text="""<p>The Mu2e experiment at Fermilab and COMET at J-PARC will search for a muon, bound in an atom, that converts into an electron without emitting neutrinos. Such an event would produce an electron with a definite energy close to the muon mass, and it would be unambiguous evidence for physics beyond the Standard Model.</p>
-<p>The ordinary decay of the bound muon is the main background. A free muon cannot give the electron more than half its mass in energy, but in an atom the nucleus absorbs the recoil momentum, and the electron spectrum extends all the way to the conversion energy. I calculate this spectrum. The radiative corrections near the endpoint, which A. Czarnecki and I computed in 2015, lower the background by about 15%. More recently D. Fontes and I formulated an effective field theory that describes the conversion signal and the decay in orbit together.</p>""",
-      keys=["Fontes:2025xbt", "Fontes:2024yvw", "Heeck:2022wer", "Szafron:2015kja", "Czarnecki:2014cxa"]),
- dict(id="bound-states", title="Bound-state QED", fig=d_bound,
-      cap="The Lamb shift separates two levels of hydrogen that the Dirac equation predicts to coincide.",
-      text="""<p>Hydrogen and hydrogen-like ions are the simplest bound systems in nature, and their spectra are measured so precisely that they determine the Rydberg constant, the radius of the proton and the mass of the electron. Theory can match this precision only if QED corrections are known to three loops and to high orders in the binding strength.</p>
-<p>I have computed several of the missing pieces: the light-by-light scattering contributions to the Lamb shift and to the magnetic moment of a bound electron, the two-loop binding corrections to the bound-electron g factor, and, with S. Karshenboim and collaborators, the complete α<sup>8</sup>m contributions to the Lamb shift of the 1S state in hydrogen.</p>""",
-      keys=["Czarnecki:2017kva", "Karshenboim:2019iuq", "Szafron:2019tho", "Czarnecki:2016lzl"]),
- dict(id="future-colliders", title="Physics at future colliders", fig=d_future,
-      cap="Higgs production at an electron–positron collider, with a vertex modified by an operator of the effective theory.",
+ dict(id="qed", title="QED corrections in flavor and muon physics", fig=[
+        (d_flavor, "A photon exchanged between the spectator quark and a muon probes the structure of the B meson."),
+        (d_muon, "Electron spectrum from a muon bound in an atom (sketch; the tail is not to scale).")],
+      text="""<p>Searches for new physics in rare decays compare a measured rate with the Standard Model prediction. At the precision now reached, the prediction depends on electromagnetic corrections, and these are sensitive to the structure of the hadron or atom in which the decaying particle is bound.</p>
+<p>The decay B<sub>s</sub> → μ<sup>+</sup>μ<sup>−</sup> is an example. Without electromagnetism the strong interaction enters only through the decay constant of the B meson. A photon exchanged between the muons and the spectator quark probes the meson at light-like separation, and the correction is enhanced by a power of the ratio of the b-quark mass to the QCD scale. M. Beneke, C. Bobeth and I found this effect in 2017; it changes the decay rate by about one percent. We later summed its leading logarithms within soft-collinear effective theory.</p>
+<p>The Mu2e experiment at Fermilab and COMET at J-PARC will search for a muon, bound in an atom, that converts into an electron without emitting neutrinos. The ordinary decay of the bound muon is the main background: the nucleus absorbs the recoil momentum, and the electron spectrum extends all the way to the conversion energy. Near this endpoint the QED corrections are large, and the search requires precise control over them. A. Czarnecki and I computed the radiative corrections to the spectrum, and D. Fontes and I have since formulated an effective field theory that describes the conversion signal and the decay in orbit together.</p>
+<p>A muonic atom is a QED bound state, and the same methods apply to ordinary atoms. For hydrogen and hydrogen-like ions I have computed light-by-light scattering contributions to the Lamb shift and the two-loop binding corrections to the g factor of a bound electron, the quantity from which the electron mass is determined.</p>""",
+      keys=["Beneke:2017vpq", "Beneke:2019slt", "Fontes:2025xbt", "Fontes:2024yvw", "Szafron:2015kja", "Czarnecki:2016lzl", "Czarnecki:2017kva"]),
+ dict(id="future-colliders", title="Physics at future colliders", fig=[(d_future, "Higgs production at an electron–positron collider, with a vertex modified by an operator of the effective theory.")],
       text="""<p>An electron–positron collider such as FCC-ee would measure the couplings of the Higgs boson to a fraction of a percent. At that level the indirect effects of new heavy particles, described by the Standard Model effective field theory, must be included beyond the leading order. With K. Asteriadis, S. Dawson and P. P. Giardino I computed the next-to-leading-order weak corrections to e<sup>+</sup>e<sup>−</sup> → ZH in this framework.</p>
 <p>The same machines need QED predictions of matching quality. M. Schnubel and I calculated the structure functions of the electron and the photon at two loops, which describe the radiation from the colliding beams. I contributed to the FCC Feasibility Study and help to organize the U.S. effort toward a future circular collider. At Brookhaven I also work on searches for new physics at the Electron-Ion Collider, including the use of machine learning to look for anomalous events.</p>""",
       keys=["Asteriadis:2024xuk", "Asteriadis:2024xts", "Schnubel:2025ejl", "Athanasakos:2026cap", "FCC:2025lpp"]),
- dict(id="quantum-information", title="Quantum information at colliders", fig=d_qis,
-      cap="Particles produced in a collision can share a single entangled spin state.",
+ dict(id="quantum-information", title="Quantum information at colliders", fig=[(d_qis, "Particles produced in a collision can share a single entangled spin state.")],
       text="""<p>The particles produced in a high-energy collision are quantum-mechanically correlated, and their decay products carry a record of those correlations. A project that I lead, funded by the U.S. Department of Energy from 2026 to 2029, asks which measures of quantum information can be extracted from collider data, how reliably they can be predicted, and whether they sharpen tests of the Higgs and electroweak interactions.</p>""",
       keys=[]),
 ]
@@ -440,7 +442,7 @@ def build_research():
                 for k in t["keys"])
             kp = f'<div class="keypapers"><h3>Selected papers</h3><ul>{lis}</ul></div>'
         secs.append(f"""<section class="section{' tint' if i % 2 else ''}" id="{t['id']}"><div class="wrap topic">
-<figure class="fig">{t['fig']()}<figcaption>{t['cap']}</figcaption></figure>
+<div class="figs">{"".join(f'<figure class="fig">{fn()}<figcaption>{cap}</figcaption></figure>' for fn, cap in t['fig'])}</div>
 <div><h2>{t['title']}</h2><div class="prose">{t['text']}</div>{kp}</div>
 </div></section>""")
     secs.append("""<section class="section" id="earlier"><div class="wrap"><h2>Earlier work</h2>
@@ -489,9 +491,10 @@ def build_home():
 
 <section class="section"><div class="wrap">
   <h2>From atoms to colliders</h2>
-  <p class="sub">The problems I work on span thirteen orders of magnitude in energy, from the binding of hydrogen to the collisions of a future collider. Select a band to read about that direction.</p>
+  <p class="sub">The problems I work on span thirteen orders of magnitude in energy, from the binding of hydrogen to the collisions of a future collider. Select a band to list the papers in that area.</p>
   <div class="scale-scroll" tabindex="0" role="group" aria-label="Energy scale, scrollable">{scale_svg()}</div>
-  <p class="scroll-hint">Scroll sideways to see the whole scale.</p>
+  <p class="scroll-hint">Scroll sideways to see the whole scale, or choose an area here.</p>
+  {area_panels()}
 </div></section>
 
 <section class="section tint"><div class="wrap">
