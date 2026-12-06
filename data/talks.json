@@ -13,7 +13,8 @@
   "mb": 1.9,
   "thumb": "assets/img/talks/2026-precision-across-scales.webp",
   "thumb_w": 960,
-  "thumb_h": 541
+  "thumb_h": 541,
+  "thumb_page": 14
  },
  {
   "year": 2026,
@@ -29,7 +30,8 @@
   "mb": 8.9,
   "thumb": "assets/img/talks/2026-dark-interactions-2026.webp",
   "thumb_w": 960,
-  "thumb_h": 541
+  "thumb_h": 541,
+  "thumb_page": 30
  },
  {
   "year": 2026,
@@ -55,7 +57,8 @@
   "mb": 41.6,
   "thumb": "assets/img/talks/2025-higgs-2025.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 5
  },
  {
   "year": 2025,
@@ -65,7 +68,14 @@
   "title": "Improving the precision of SM calculations",
   "url": "https://meetings-archive.aps.org/smt/2025/apr-r03/3/",
   "link": "Abstract",
-  "in_cv": true
+  "in_cv": true,
+  "pages": 60,
+  "file": "talks/2025-aps-global-physics-summit.pdf",
+  "mb": 8.3,
+  "thumb": "assets/img/talks/2025-aps-global-physics-summit.webp",
+  "thumb_page": 19,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2025,
@@ -91,7 +101,8 @@
   "mb": 4.5,
   "thumb": "assets/img/talks/2025-slac-seminar.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 4
  },
  {
   "year": 2025,
@@ -107,7 +118,8 @@
   "mb": 3.6,
   "thumb": "assets/img/talks/2025-stony-brook-university-seminar.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 3
  },
  {
   "year": 2024,
@@ -123,7 +135,8 @@
   "mb": 1.7,
   "thumb": "assets/img/talks/2024-loops-and-legs.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 2
  },
  {
   "year": 2023,
@@ -149,7 +162,8 @@
   "mb": 5.5,
   "thumb": "assets/img/talks/2023-radcor-2023.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 6
  },
  {
   "year": 2023,
@@ -165,7 +179,8 @@
   "mb": 3.5,
   "thumb": "assets/img/talks/2023-us-fcc-workshop.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 4
  },
  {
   "year": 2023,
@@ -265,7 +280,14 @@
   "title": "Phenomenology with inclusive cross sections at N3LO",
   "url": "https://conference.ippp.dur.ac.uk/event/1171/",
   "link": "Event page",
-  "in_cv": true
+  "in_cv": true,
+  "pages": 42,
+  "file": "talks/2023-ippp-durham-seminar.pdf",
+  "mb": 9.7,
+  "thumb": "assets/img/talks/2023-ippp-durham-seminar.webp",
+  "thumb_page": 17,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2022,
@@ -281,7 +303,8 @@
   "mb": 1.3,
   "thumb": "assets/img/talks/2022-xx-loopfest-2022.webp",
   "thumb_w": 960,
-  "thumb_h": 540
+  "thumb_h": 540,
+  "thumb_page": 8
  },
  {
   "year": 2022,
@@ -297,7 +320,8 @@
   "mb": 10.5,
   "thumb": "assets/img/talks/2022-cern-seminar.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 15
  },
  {
   "year": 2022,
@@ -327,7 +351,14 @@
   "title": "Soft Collinear Gravity",
   "url": "https://indico.cern.ch/event/1133473/",
   "link": "Event page",
-  "in_cv": true
+  "in_cv": true,
+  "pages": 48,
+  "file": "talks/2022-cern-gravity-seminar.pdf",
+  "mb": 1.6,
+  "thumb": "assets/img/talks/2022-cern-gravity-seminar.webp",
+  "thumb_page": 32,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2022,
@@ -337,7 +368,14 @@
   "title": "Theoretical uncertainties due to missing higher orders in perturbative computations",
   "url": null,
   "link": null,
-  "in_cv": true
+  "in_cv": true,
+  "pages": 30,
+  "file": "talks/2022-university-of-sussex-seminar.pdf",
+  "mb": 1.7,
+  "thumb": "assets/img/talks/2022-university-of-sussex-seminar.webp",
+  "thumb_page": 8,
+  "thumb_w": 960,
+  "thumb_h": 540
  },
  {
   "year": 2021,
@@ -353,7 +391,8 @@
   "mb": 2.3,
   "thumb": "assets/img/talks/2021-ckm-2021.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 12
  },
  {
   "year": 2021,
@@ -369,7 +408,8 @@
   "mb": 2.3,
   "thumb": "assets/img/talks/2021-matter-to-the-deepest.webp",
   "thumb_w": 960,
-  "thumb_h": 540
+  "thumb_h": 540,
+  "thumb_page": 7
  },
  {
   "year": 2021,
@@ -385,7 +425,8 @@
   "mb": 0.8,
   "thumb": "assets/img/talks/2021-radcor-loopfest-2021.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 3
  },
  {
   "year": 2021,
@@ -411,7 +452,8 @@
   "mb": 14.0,
   "thumb": "assets/img/talks/2020-mitp-workshop.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 21
  },
  {
   "year": 2020,
@@ -427,7 +469,8 @@
   "mb": 10.9,
   "thumb": "assets/img/talks/2020-bnl-seminar.webp",
   "thumb_w": 960,
-  "thumb_h": 540
+  "thumb_h": 540,
+  "thumb_page": 56
  },
  {
   "year": 2020,
@@ -463,7 +506,8 @@
   "mb": 14.0,
   "thumb": "assets/img/talks/2020-bnl-seminar-2.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 2
  },
  {
   "year": 2019,
@@ -479,7 +523,8 @@
   "mb": 0.6,
   "thumb": "assets/img/talks/2019-lhcb-implications.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 24
  },
  {
   "year": 2019,
@@ -495,7 +540,8 @@
   "mb": 0.8,
   "thumb": "assets/img/talks/2019-radcor-2019.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 29
  },
  {
   "year": 2019,
@@ -511,7 +557,8 @@
   "mb": 2.4,
   "thumb": "assets/img/talks/2019-qed-b-decays-paris.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 55
  },
  {
   "year": 2019,
@@ -527,7 +574,8 @@
   "mb": 1.2,
   "thumb": "assets/img/talks/2019-matter-to-the-deepest.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 11
  },
  {
   "year": 2019,
@@ -553,7 +601,8 @@
   "mb": 1.5,
   "thumb": "assets/img/talks/2019-fcc-ee-workshop.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 18
  },
  {
   "year": 2019,
@@ -579,7 +628,8 @@
   "mb": 1.5,
   "thumb": "assets/img/talks/2018-science-week.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 11
  },
  {
   "year": 2018,
@@ -595,7 +645,8 @@
   "mb": 0.6,
   "thumb": "assets/img/talks/2018-nlp-workshop-amsterdam.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 27
  },
  {
   "year": 2018,
@@ -611,7 +662,8 @@
   "mb": 0.7,
   "thumb": "assets/img/talks/2018-desy.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 19
  },
  {
   "year": 2018,
@@ -627,7 +679,8 @@
   "mb": 0.5,
   "thumb": "assets/img/talks/2018-scet-2018.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 19
  },
  {
   "year": 2018,
@@ -643,7 +696,8 @@
   "mb": 0.6,
   "thumb": "assets/img/talks/2018-mitp-workshop.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 20
  },
  {
   "year": 2018,
@@ -659,7 +713,8 @@
   "mb": 0.4,
   "thumb": "assets/img/talks/2018-xxiv-epiphany-conference.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 9
  },
  {
   "year": 2018,
@@ -695,7 +750,8 @@
   "mb": 0.4,
   "thumb": "assets/img/talks/2017-matter-to-the-deepest.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 17
  },
  {
   "year": 2017,
@@ -751,7 +807,8 @@
   "mb": 5.1,
   "thumb": "assets/img/talks/2016-radiative-corrections-jlab.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 35
  },
  {
   "year": 2016,
@@ -777,7 +834,8 @@
   "mb": 3.3,
   "thumb": "assets/img/talks/2015-radcor-loopfest-2015.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 10
  },
  {
   "year": 2015,
@@ -793,7 +851,8 @@
   "mb": 3.7,
   "thumb": "assets/img/talks/2015-matter-to-the-deepest.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 10
  },
  {
   "year": 2015,
@@ -823,7 +882,14 @@
   "title": "Muons at the intensity frontier",
   "url": null,
   "link": null,
-  "in_cv": true
+  "in_cv": true,
+  "pages": 42,
+  "file": "talks/2015-triumf-seminar.pdf",
+  "mb": 4.6,
+  "thumb": "assets/img/talks/2015-triumf-seminar.webp",
+  "thumb_page": 15,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2014,
@@ -849,7 +915,8 @@
   "mb": 1.4,
   "thumb": "assets/img/talks/2013-matter-to-the-deepest.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 18
  },
  {
   "year": 2012,
@@ -865,7 +932,8 @@
   "mb": 0.2,
   "thumb": "assets/img/talks/2012-lhcphenonet.webp",
   "thumb_w": 960,
-  "thumb_h": 721
+  "thumb_h": 721,
+  "thumb_page": 9
  },
  {
   "year": 2012,
@@ -891,7 +959,8 @@
   "mb": 1.0,
   "thumb": "assets/img/talks/2011-radcor-2011.webp",
   "thumb_w": 960,
-  "thumb_h": 720
+  "thumb_h": 720,
+  "thumb_page": 23
  },
  {
   "year": 2011,

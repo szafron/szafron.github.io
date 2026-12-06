@@ -156,7 +156,7 @@ def talk_links(t):
 def talk_item(t):
     kinds = [t["kind"]] + (["slides"] if t.get("file") else [])
     if t.get("thumb"):
-        shot = (f'<a class="shot" href="{t["file"]}" tabindex="-1" aria-hidden="true"><span class="slide">'
+        shot = (f'<a class="shot" href="{t["file"]}#page={t.get("thumb_page", 1)}" tabindex="-1" aria-hidden="true"><span class="slide">'
                 f'<img src="{t["thumb"]}" alt="" loading="lazy" width="{t["thumb_w"]}" height="{t["thumb_h"]}"></span></a>')
     else:
         shot = '<span class="shot noslide"></span>'
@@ -577,7 +577,7 @@ def build_publications():
 </div></section>"""
     page("publications.html", f"Publications | {ME}",
          "Publications of Robert Szafron: papers, reports and conference proceedings in theoretical particle physics.",
-         body, head="<h1>Publications</h1><p>Papers, collaboration reports and proceedings, newest first.</p>", seed=23)
+         body, head="<h1>Publications</h1><p>Papers, reports and proceedings.</p>", seed=23)
 
 
 # --------------------------------------------------------------------- talks
@@ -625,13 +625,6 @@ def build_cv():
         ("2008–2012", S("PhD with distinction"), "University of Silesia, Poland"),
         ("2005–2008", S("MSc"), "University of Silesia, Poland"),
     ])
-    interests = """<ul class="plain">
-<li>Precision quantum field theory for collider and intensity-frontier physics</li>
-<li>QCD and QED factorization, resummation and higher-order perturbative calculations</li>
-<li>Effective field theories and precision phenomenology</li>
-<li>Collider, Higgs, electroweak and flavor physics</li>
-<li>Muon physics and charged-lepton flavor violation</li>
-<li>Bound-state QED and precision atomic physics</li></ul>"""
     grants = ("<h3>External grants</h3>" + rows([
         ("2026–2029", S("Quantum Information Signatures at Colliders"), "Lead PI. U.S. Department of Energy, Quantum Outposts on the Energy and Intensity Frontiers (LAB 26-3565)"),
         ("2011–2013", S("Neutrino oscillations in effective model with non-standard interactions"), "Principal investigator. Polish National Science Centre grant for PhD students"),
@@ -687,7 +680,7 @@ def build_cv():
         ("2022–2026", "EIC Theory Institute, Local Steering Committee"),
         ("2022–2023", "Nuclear and Particle Physics focus group on efficiency, Brookhaven"),
     ]))
-    sections = [("Positions", positions), ("Education", education), ("Research interests", interests),
+    sections = [("Positions", positions), ("Education", education),
                 ("Grants and awards", grants), ("Teaching and mentoring", teaching),
                 ("Service", organizing)]
     body = '<section class="section"><div class="wrap">' + "".join(

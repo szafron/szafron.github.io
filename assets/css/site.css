@@ -154,7 +154,9 @@ sup, sub { line-height: 0; }
 .deck { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 28px 24px; list-style: none; margin: 0; padding: 0; }
 .deck a { color: var(--ink); text-decoration: none; display: block; }
 .deck .slide, .talk .slide { display: block; aspect-ratio: 16 / 10; overflow: hidden; background: var(--white); border: 1px solid var(--line); border-radius: 6px; }
-.slide img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+.slide img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.talk .slide { aspect-ratio: auto; }
+.talk .slide img { height: auto; }
 .deck a:hover .slide, .talk a:hover .slide { border-color: var(--ink); }
 .deck h3 { font-size: 19px; line-height: 1.3; margin-top: 13px; letter-spacing: 0; }
 .deck a:hover h3 { color: var(--blue); }

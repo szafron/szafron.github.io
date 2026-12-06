@@ -21,8 +21,9 @@ It needs only the Python standard library.
 
 To pick up new papers, run `python3 tools/update_publications.py` and then the build.
 
-To add a talk, put the PDF in `talks/`, add an entry to `data/talks.json`, and rebuild.
-A thumbnail of the first slide goes in `assets/img/talks/` (WebP, 960 pixels wide).
+To add a talk, put the PDF in `talks/` and add an entry to `data/talks.json`. Then choose the slide
+that represents it, for example `python3 tools/thumbnail.py talks/2025-higgs-2025.pdf 5` for page 5,
+and rebuild. The same command changes the slide shown for an existing talk.
 
 ## Credits
 
