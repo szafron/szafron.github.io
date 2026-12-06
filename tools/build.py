@@ -305,6 +305,21 @@ def d_muon():
     return svg(s, "Sketch of the electron energy spectrum from the decay of a bound muon, with the conversion signal at the endpoint", h=238)
 
 
+def d_bound():
+    s = label(92, 30, "Dirac theory", "d-s") + label(252, 30, "with QED corrections", "d-s")
+    s += '<path class="d-ink" d="M40,66 L144,66 M40,150 L144,150"/>'
+    s += '<path class="d-ink" d="M200,66 L304,66 M200,138 L304,138"/><path class="d-soft" d="M200,164 L304,164"/>'
+    s += '<path class="d-thin" stroke-dasharray="2 4" d="M144,66 L200,66 M144,150 L200,138 M144,150 L200,164"/>'
+    s += label(36, 60, "2P<tspan dy='4' font-size='11'>3/2</tspan><tspan dy='-4'>​</tspan>", "d-t", "start").replace('x="36"', 'x="40"')
+    s += label(40, 144, "2S<tspan dy='4' font-size='11'>1/2</tspan><tspan dy='-4'>​</tspan>, 2P<tspan dy='4' font-size='11'>1/2</tspan><tspan dy='-4'>​</tspan>", "d-t", "start")
+    s += label(200, 60, "2P<tspan dy='4' font-size='11'>3/2</tspan><tspan dy='-4'>​</tspan>", "d-t", "start")
+    s += label(200, 132, "2S<tspan dy='4' font-size='11'>1/2</tspan><tspan dy='-4'>​</tspan>", "d-t", "start")
+    s += label(200, 184, "2P<tspan dy='4' font-size='11'>1/2</tspan><tspan dy='-4'>​</tspan>", "d-t", "start")
+    s += '<path class="d-soft" stroke-width="1.4" d="M316,140 L316,162 M312,145 L316,139 L320,145 M312,157 L316,163 L320,157"/>'
+    s += label(252, 206, "Lamb shift, 1058 MHz", "d-s d-ts")
+    return svg(s, "The n = 2 levels of hydrogen: degenerate in Dirac theory, split by the Lamb shift once QED corrections are included")
+
+
 def d_future():
     s = fermion(26, 44, 120, 110) + fermion(120, 110, 26, 176)
     s += wavy(120, 110, 214, 110)
@@ -313,6 +328,18 @@ def d_future():
     s += label(16, 42, "e⁻") + label(16, 188, "e⁺") + label(165, 134, "Z*") + label(320, 50, "Z") + label(320, 178, "H")
     s += label(214, 90, "new physics", "d-s d-tc")
     return svg(s, "Electron-positron annihilation into a Z boson and a Higgs boson, with a vertex modified by new physics")
+
+
+def d_bsm():
+    s = fermion(26, 62, 232, 62, arrow=False) + fermion(232, 158, 26, 158, arrow=False)
+    s += fermion(232, 62, 262, 110, arrow=False) + fermion(262, 110, 232, 158, arrow=False)
+    for x in (78, 128, 178):
+        s += wavy(x, 62, x, 158, cls="d-soft")
+        s += dot(x, 62, 3) + dot(x, 158, 3)
+    s += wavy(262, 110, 322, 110) + dot(262, 110, 4.5)
+    s += label(16, 67, "χ") + label(16, 163, "χ")
+    s += label(150, 196, "W, Z and γ exchange", "d-s d-ts")
+    return svg(s, "Two dark matter particles exchange electroweak gauge bosons many times before they annihilate")
 
 
 def d_qis():
@@ -330,13 +357,14 @@ def d_qis():
 # ------------------------------------------------------------- energy scale
 # topic -> (name shown, section of the research page)
 AREAS = {
-    "bound": ("Bound-state QED", "qed"),
+    "bound": ("Bound-state QED", "bound-states"),
     "muon": ("Muon physics", "qed"),
     "flavor": ("Flavor physics", "qed"),
     "collider": ("Higgs and collider physics", "colliders"),
     "future": ("Future colliders", "future-colliders"),
     "eft": ("Effective field theory and factorization", "factorization"),
-    "other": ("Neutrinos, dark matter and other topics", "earlier"),
+    "gravity": ("EFTs for gravity and other topics", "factorization"),
+    "bsm": ("Neutrinos, dark matter and BSM", "bsm"),
 }
 
 
@@ -418,9 +446,12 @@ TOPICS = [
         (d_muon, "Electron spectrum from a muon bound in an atom (sketch; the tail is not to scale).")],
       text="""<p>Searches for new physics in rare decays compare a measured rate with the Standard Model prediction. At the precision now reached, the prediction depends on electromagnetic corrections, and these are sensitive to the structure of the hadron or atom in which the decaying particle is bound.</p>
 <p>The decay B<sub>s</sub> → μ<sup>+</sup>μ<sup>−</sup> is an example. Without electromagnetism the strong interaction enters only through the decay constant of the B meson. A photon exchanged between the muons and the spectator quark probes the meson at light-like separation, and the correction is enhanced by a power of the ratio of the b-quark mass to the QCD scale. M. Beneke, C. Bobeth and I found this effect in 2017; it changes the decay rate by about one percent. We later summed its leading logarithms within soft-collinear effective theory.</p>
-<p>The Mu2e experiment at Fermilab and COMET at J-PARC will search for a muon, bound in an atom, that converts into an electron without emitting neutrinos. The ordinary decay of the bound muon is the main background: the nucleus absorbs the recoil momentum, and the electron spectrum extends all the way to the conversion energy. Near this endpoint the QED corrections are large, and the search requires precise control over them. A. Czarnecki and I computed the radiative corrections to the spectrum, and D. Fontes and I have since formulated an effective field theory that describes the conversion signal and the decay in orbit together.</p>
-<p>A muonic atom is a QED bound state, and the same methods apply to ordinary atoms. For hydrogen and hydrogen-like ions I have computed light-by-light scattering contributions to the Lamb shift and the two-loop binding corrections to the g factor of a bound electron, the quantity from which the electron mass is determined.</p>""",
-      keys=["Beneke:2017vpq", "Beneke:2019slt", "Fontes:2025xbt", "Fontes:2024yvw", "Szafron:2015kja", "Czarnecki:2016lzl", "Czarnecki:2017kva"]),
+<p>The Mu2e experiment at Fermilab and COMET at J-PARC will search for a muon, bound in an atom, that converts into an electron without emitting neutrinos. The ordinary decay of the bound muon is the main background: the nucleus absorbs the recoil momentum, and the electron spectrum extends all the way to the conversion energy. Near this endpoint the QED corrections are large, and the search requires precise control over them. A. Czarnecki and I computed the radiative corrections to the spectrum, and D. Fontes and I have since formulated an effective field theory that describes the conversion signal and the decay in orbit together.</p>""",
+      keys=["Beneke:2017vpq", "Beneke:2019slt", "Fontes:2025xbt", "Fontes:2024yvw", "Szafron:2015kja"]),
+ dict(id="bound-states", title="Bound-state QED", fig=[(d_bound, "The Lamb shift separates two levels of hydrogen that the Dirac equation predicts to coincide.")],
+      text="""<p>Hydrogen and hydrogen-like ions are the simplest bound systems in nature, and their spectra are measured so precisely that they determine the Rydberg constant, the radius of the proton and the mass of the electron. Theory can match this precision only if QED corrections are known to three loops and to high orders in the binding strength.</p>
+<p>I have computed several of the missing pieces: the light-by-light scattering contributions to the Lamb shift and to the magnetic moment of a bound electron, the two-loop binding corrections to the bound-electron g factor, and, with S. Karshenboim and collaborators, the complete α<sup>8</sup>m contributions to the Lamb shift of the 1S state in hydrogen.</p>""",
+      keys=["Czarnecki:2017kva", "Karshenboim:2019iuq", "Szafron:2019tho", "Czarnecki:2016lzl"]),
  dict(id="future-colliders", title="Physics at future colliders", fig=[(d_future, "Higgs production at an electron–positron collider, with a vertex modified by an operator of the effective theory.")],
       text="""<p>An electron–positron collider such as FCC-ee would measure the couplings of the Higgs boson to a fraction of a percent. At that level the indirect effects of new heavy particles, described by the Standard Model effective field theory, must be included beyond the leading order. With K. Asteriadis, S. Dawson and P. P. Giardino I computed the next-to-leading-order weak corrections to e<sup>+</sup>e<sup>−</sup> → ZH in this framework.</p>
 <p>The same machines need QED predictions of matching quality. M. Schnubel and I calculated the structure functions of the electron and the photon at two loops, which describe the radiation from the colliding beams. I contributed to the FCC Feasibility Study and help to organize the U.S. effort toward a future circular collider. At Brookhaven I also work on searches for new physics at the Electron-Ion Collider, including the use of machine learning to look for anomalous events.</p>""",
@@ -428,6 +459,12 @@ TOPICS = [
  dict(id="quantum-information", title="Quantum information at colliders", fig=[(d_qis, "Particles produced in a collision can share a single entangled spin state.")],
       text="""<p>The particles produced in a high-energy collision are quantum-mechanically correlated, and their decay products carry a record of those correlations. A project that I lead, funded by the U.S. Department of Energy from 2026 to 2029, asks which measures of quantum information can be extracted from collider data, how reliably they can be predicted, and whether they sharpen tests of the Higgs and electroweak interactions.</p>""",
       keys=[]),
+ dict(id="bsm", title="Neutrinos, dark matter and physics beyond the Standard Model", fig=[
+        (d_bsm, "The Sommerfeld effect: repeated exchange of gauge bosons between slow dark matter particles changes their annihilation rate.")],
+      text="""<p>If dark matter is the wino, the neutral partner of the W boson in supersymmetric models, its annihilation rate is strongly modified by the exchange of electroweak gauge bosons between the slowly moving particles. This is the Sommerfeld effect. With M. Beneke and K. Urban I computed the potential that governs it at next-to-leading order, and from it the relic abundance of wino dark matter.</p>
+<p>Left-right symmetric models extend the electroweak gauge group and predict heavy gauge bosons, doubly charged Higgs bosons and right-handed neutrinos. With J. Gluza and collaborators I studied how precise low-energy data constrain these models at one loop, and how their new particles could be found at the LHC.</p>
+<p>My doctoral work at the University of Silesia concerned neutrino oscillations: how non-standard interactions change the states in which neutrinos are produced and detected, and whether experiments could distinguish Dirac from Majorana neutrinos.</p>""",
+      keys=["Beneke:2020vff", "Beneke:2019qaa", "Bambhaniya:2013wza", "Chakrabortty:2012pp", "delAguila:2009vv", "Ochman:2007vn"]),
 ]
 
 
@@ -445,10 +482,8 @@ def build_research():
 <div class="figs">{"".join(f'<figure class="fig">{fn()}<figcaption>{cap}</figcaption></figure>' for fn, cap in t['fig'])}</div>
 <div><h2>{t['title']}</h2><div class="prose">{t['text']}</div>{kp}</div>
 </div></section>""")
-    secs.append("""<section class="section" id="earlier"><div class="wrap"><h2>Earlier work</h2>
-<div class="prose"><p>Before these projects I studied the annihilation of wino dark matter, where the exchange of electroweak gauge bosons between slowly moving particles has to be summed to all orders, and the signals of left-right symmetric models at the LHC. My doctoral thesis at the University of Silesia dealt with neutrino oscillations in the presence of non-standard interactions.</p></div></div></section>""")
     page("research.html", f"Research | {ME}",
-         "Research of Robert Szafron: precision collider physics, factorization beyond leading power, QED corrections in flavor and muon physics, bound-state QED and future colliders.",
+         "Research of Robert Szafron: precision collider physics, factorization beyond leading power, QED corrections in flavor and muon physics, bound-state QED, future colliders and physics beyond the Standard Model.",
          "\n".join(secs),
          head="<h1>Research</h1><p>Calculations for experiments from atomic spectroscopy to future colliders, organized by effective field theory.</p>",
          seed=11)

@@ -90,7 +90,7 @@ def main():
     json.dump(out, open(PATH, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     print(f"{len(out)} records, {len(new)} new")
     if new:
-        print("Give each new entry its topics (bound, muon, flavor, collider, future, eft, other) in the JSON file.")
+        print("Give each new entry its topics (bound, muon, flavor, collider, future, eft, gravity, bsm) in the JSON file.")
     for e in new:
         flag = "  <-- fix the mathematics in this title by hand" if re.search(r"[$\\]|<math", e["title"]) else ""
         print(f"  [{e['cat']}] {e['key']}: {e['title']}{flag}")
