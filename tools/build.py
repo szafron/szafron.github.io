@@ -508,7 +508,7 @@ def build_home():
   </ul>"""
     body = f"""<section class="section tint"><div class="wrap about">
   <div class="prose">
-    <p>I am a theoretical physicist at Brookhaven National Laboratory. I calculate what the Standard Model predicts, with enough precision that a disagreement with experiment would mean something.</p>
+    <p>I am a theoretical physicist at Brookhaven National Laboratory. I calculate what the Standard Model predicts, precisely enough to reveal subtle quantum effects and to test the fundamental laws of nature.</p>
     <p>Most of these calculations involve several widely separated energy scales, and the perturbative series then contains large logarithms of their ratios. Effective field theory separates the scales and sums the logarithms. I apply it to Higgs production at the LHC, to rare decays of muons and B mesons, and to the spectra of hydrogen-like atoms. I also work on extending factorization theorems beyond leading power, where the standard methods fail.</p>
     <p>At Brookhaven I help to prepare the physics case for the next generation of colliders, the Future Circular Collider and the Electron-Ion Collider, and I lead a Department of Energy project on quantum information in collider physics.</p>
   </div>
@@ -538,7 +538,7 @@ def build_home():
 </div></section>
 
 <section class="section"><div class="wrap">
-  <div class="head-row"><h2>Recent talks</h2><a class="more" href="talks.html">All {len(talks)} talks, {sum(1 for t in talks if t.get("file"))} with slides</a></div>
+  <div class="head-row"><h2>Recent talks</h2><a class="more" href="talks.html">All {len(talks)} talks</a></div>
   <ul class="deck">{"".join(deck_item(t) for t in recent)}</ul>
 </div></section>"""
     page("index.html", f"{ME} | Theoretical physics",
@@ -599,7 +599,7 @@ def build_talks():
 </div></section>"""
     page("talks.html", f"Talks | {ME}",
          "Conference talks and seminars by Robert Szafron, with slides.",
-         body, head=f"<h1>Talks</h1><p>Conference talks and invited seminars since 2009. Slides for {n_slides} of them are kept here.</p>", seed=5)
+         body, head="<h1>Talks</h1><p>Conference talks and invited seminars.</p>", seed=5)
 
 
 # ------------------------------------------------------------------------ CV
@@ -686,14 +686,10 @@ def build_cv():
         ("2023–2025", "Advisory Council of the Associate Laboratory Director for Nuclear and Particle Physics, Brookhaven"),
         ("2022–2026", "EIC Theory Institute, Local Steering Committee"),
         ("2022–2023", "Nuclear and Particle Physics focus group on efficiency, Brookhaven"),
-    ]) + "<h3>Peer review</h3>" + """<p><strong>Journals.</strong> Science, Phys. Rev. Lett., Phys. Lett. B, JHEP, Phys. Rev. A, Phys. Rev. D, Eur. Phys. J. C, Eur. Phys. J. Plus, Can. J. Phys., Int. J. Mod. Phys. A, Mod. Phys. Lett. A, Ann. Phys., At. Data Nucl. Data Tables.</p>
-<p><strong>Funding agencies.</strong> Swiss National Science Foundation, U.S. Department of Energy.</p>""")
-    n_slides = sum(1 for t in talks if t.get("file"))
-    output = f"""<p>{sum(1 for p in pubs if p['cat'] == 'paper')} papers, {sum(1 for p in pubs if p['cat'] == 'report')} collaboration reports and white papers, and {sum(1 for p in pubs if p['cat'] == 'proceedings')} conference proceedings: see <a href="publications.html">Publications</a>.</p>
-<p>{sum(1 for t in talks if t['kind'] == 'conference')} conference talks and {sum(1 for t in talks if t['kind'] == 'seminar')} invited seminars: see <a href="talks.html">Talks</a>.</p>"""
+    ]))
     sections = [("Positions", positions), ("Education", education), ("Research interests", interests),
                 ("Grants and awards", grants), ("Teaching and mentoring", teaching),
-                ("Service", organizing), ("Publications and talks", output)]
+                ("Service", organizing)]
     body = '<section class="section"><div class="wrap">' + "".join(
         f'<div class="cv-row"><h2>{h}</h2><div>{c}</div></div>' for h, c in sections) + "</div></section>"
     page("cv.html", f"Curriculum vitae | {ME}",
