@@ -586,7 +586,14 @@
   "title": "Power-enhanced QED corrections in flavour physics",
   "url": "https://www.ph.ed.ac.uk/events/2020/79989-power-enhanced-qed-corrections-in-flavour-physics",
   "link": "Event page",
-  "in_cv": true
+  "in_cv": true,
+  "pages": 66,
+  "file": "talks/2020-university-of-edinburgh-seminar.pdf",
+  "mb": 13.1,
+  "thumb": "assets/img/talks/2020-university-of-edinburgh-seminar.webp",
+  "thumb_page": 47,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2020,
