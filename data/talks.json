@@ -85,7 +85,14 @@
   "title": "EFTs at Future Colliders: Rise of the Power Expansion",
   "url": "https://online.kitp.ucsb.edu/online/particles25/szafron/",
   "link": "Video and slides",
-  "in_cv": true
+  "in_cv": true,
+  "pages": 38,
+  "file": "talks/2025-kitp-particle-theory.pdf",
+  "mb": 4.8,
+  "thumb": "assets/img/talks/2025-kitp-particle-theory.webp",
+  "thumb_page": 3,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2025,
@@ -220,7 +227,14 @@
   "title": "Uncertainty of perturbative QCD predictions",
   "url": "https://talks.cam.ac.uk/talk/index/199807/",
   "link": "Event page",
-  "in_cv": true
+  "in_cv": true,
+  "pages": 52,
+  "file": "talks/2023-university-of-cambridge-seminar.pdf",
+  "mb": 9.5,
+  "thumb": "assets/img/talks/2023-university-of-cambridge-seminar.webp",
+  "thumb_page": 19,
+  "thumb_w": 960,
+  "thumb_h": 742
  },
  {
   "year": 2023,
@@ -331,7 +345,14 @@
   "title": "Theoretical uncertainties due to missing higher orders in QCD",
   "url": "https://conference.ippp.dur.ac.uk/event/1126/",
   "link": "Event page",
-  "in_cv": true
+  "in_cv": true,
+  "pages": 32,
+  "file": "talks/2022-ippp-durham-seminar.pdf",
+  "mb": 3.4,
+  "thumb": "assets/img/talks/2022-ippp-durham-seminar.webp",
+  "thumb_page": 7,
+  "thumb_w": 960,
+  "thumb_h": 540
  },
  {
   "year": 2022,
@@ -341,7 +362,14 @@
   "title": "Power-enhanced QED corrections in flavor physics",
   "url": null,
   "link": null,
-  "in_cv": true
+  "in_cv": true,
+  "pages": 67,
+  "file": "talks/2022-university-of-kentucky-seminar.pdf",
+  "mb": 14.3,
+  "thumb": "assets/img/talks/2022-university-of-kentucky-seminar.webp",
+  "thumb_page": 22,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2022,
@@ -436,7 +464,14 @@
   "title": "Muon decay in orbit",
   "url": null,
   "link": null,
-  "in_cv": true
+  "in_cv": true,
+  "pages": 18,
+  "file": "talks/2021-mu2e-ii-snowmass22-workshop.pdf",
+  "mb": 2.2,
+  "thumb": "assets/img/talks/2021-mu2e-ii-snowmass22-workshop.webp",
+  "thumb_page": 3,
+  "thumb_w": 960,
+  "thumb_h": 540
  },
  {
   "year": 2020,
@@ -480,7 +515,14 @@
   "title": "Wino Dark Matter and Sommerfeld effect at the next-to-leading order",
   "url": null,
   "link": null,
-  "in_cv": true
+  "in_cv": true,
+  "pages": 62,
+  "file": "talks/2020-university-of-warsaw-seminar.pdf",
+  "mb": 9.1,
+  "thumb": "assets/img/talks/2020-university-of-warsaw-seminar.webp",
+  "thumb_page": 56,
+  "thumb_w": 960,
+  "thumb_h": 540
  },
  {
   "year": 2020,
@@ -583,9 +625,16 @@
   "event": "SCET 2019",
   "place": "San Diego, CA, USA",
   "title": "Threshold resummation at NLP: Drell-Yan q q̄ channel and gg → H",
-  "url": "https://indico.physics.lbl.gov/event/694/contributions/3327/attachments/1828/2250/presentation.pdf",
-  "link": "Slides at the host",
-  "in_cv": true
+  "url": null,
+  "link": null,
+  "in_cv": true,
+  "pages": 47,
+  "file": "talks/2019-scet-2019.pdf",
+  "mb": 0.6,
+  "thumb": "assets/img/talks/2019-scet-2019.webp",
+  "thumb_page": 27,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2019,
@@ -791,7 +840,14 @@
   "title": "Decay of a bound muon",
   "url": null,
   "link": null,
-  "in_cv": true
+  "in_cv": true,
+  "pages": 23,
+  "file": "talks/2016-continuous-advances-in-qcd.pdf",
+  "mb": 2.8,
+  "thumb": "assets/img/talks/2016-continuous-advances-in-qcd.webp",
+  "thumb_page": 5,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2016,
@@ -943,7 +999,14 @@
   "title": "ρ–γ mixing and e<sup>+</sup>e<sup>−</sup> vs. τ spectral functions",
   "url": null,
   "link": null,
-  "in_cv": true
+  "in_cv": true,
+  "pages": 48,
+  "file": "talks/2012-university-of-warsaw-seminar.pdf",
+  "mb": 1.2,
+  "thumb": "assets/img/talks/2012-university-of-warsaw-seminar.webp",
+  "thumb_page": 26,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2011,
@@ -978,9 +1041,16 @@
   "event": "Working Group on Radiative Corrections and MC Generators for Low Energies",
   "place": "Frascati, Italy",
   "title": "ρ–γ mixing and e<sup>+</sup>e<sup>−</sup> vs. τ spectral functions",
-  "url": "https://agenda.infn.it/event/3313/contributions/45501/attachments/31967/37612/aasem_v2.pdf",
-  "link": "Slides at the host",
-  "in_cv": true
+  "url": null,
+  "link": null,
+  "in_cv": true,
+  "pages": 48,
+  "file": "talks/2011-radio-montecarlow-frascati.pdf",
+  "mb": 1.4,
+  "thumb": "assets/img/talks/2011-radio-montecarlow-frascati.webp",
+  "thumb_page": 23,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2011,
