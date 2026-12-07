@@ -849,9 +849,16 @@
   "event": "From Phi to Psi",
   "place": "Mainz, Germany",
   "title": "Precision QED systems",
-  "url": "https://indico.mitp.uni-mainz.de/event/86/contributions/2705/attachments/2098/2206/presentation.pdf",
-  "link": "Slides at the host",
-  "in_cv": true
+  "url": null,
+  "link": null,
+  "in_cv": true,
+  "pages": 18,
+  "file": "talks/2017-from-phi-to-psi.pdf",
+  "mb": 0.3,
+  "thumb": "assets/img/talks/2017-from-phi-to-psi.webp",
+  "thumb_page": 9,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2017,
@@ -910,9 +917,16 @@
   "event": "CLFV 2016",
   "place": "Charlottesville, VA, USA",
   "title": "Decay of a bound muon",
-  "url": "https://indico.fnal.gov/event/11128/contributions/6472/attachments/4576/5999/2016CLFV.pdf",
-  "link": "Slides at the host",
-  "in_cv": true
+  "url": null,
+  "link": null,
+  "in_cv": true,
+  "pages": 52,
+  "file": "talks/2016-clfv-2016.pdf",
+  "mb": 6.0,
+  "thumb": "assets/img/talks/2016-clfv-2016.webp",
+  "thumb_page": 20,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2016,
@@ -954,9 +968,16 @@
   "event": "XV Loopfest 2016",
   "place": "Buffalo, NY, USA",
   "title": "Decay of a bound muon",
-  "url": "https://indico.fnal.gov/event/10897/contributions/5795/attachments/4140/5438/2016Loopfest.pdf",
-  "link": "Slides at the host",
-  "in_cv": true
+  "url": null,
+  "link": null,
+  "in_cv": true,
+  "pages": 33,
+  "file": "talks/2016-xv-loopfest-2016.pdf",
+  "mb": 4.4,
+  "thumb": "assets/img/talks/2016-xv-loopfest-2016.webp",
+  "thumb_page": 8,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2015,
@@ -1000,7 +1021,14 @@
   "title": "Radiative corrections to muon decay in orbit spectrum",
   "url": null,
   "link": null,
-  "in_cv": true
+  "in_cv": true,
+  "pages": 36,
+  "file": "talks/2015-fermilab-seminar.pdf",
+  "mb": 5.8,
+  "thumb": "assets/img/talks/2015-fermilab-seminar.webp",
+  "thumb_page": 12,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2015,
@@ -1030,6 +1058,40 @@
   "thumb_h": 720
  },
  {
+  "year": 2015,
+  "kind": "meeting",
+  "event": "Mu2e Collaboration Meeting",
+  "place": "Fermilab, Batavia, IL, USA",
+  "title": "Muon decay in orbit spectrum: recent progress",
+  "url": null,
+  "link": null,
+  "in_cv": false,
+  "pages": 22,
+  "file": "talks/2015-mu2e-collaboration-meeting.pdf",
+  "mb": 3.7,
+  "thumb": "assets/img/talks/2015-mu2e-collaboration-meeting.webp",
+  "thumb_page": 7,
+  "thumb_w": 960,
+  "thumb_h": 720
+ },
+ {
+  "year": 2015,
+  "kind": "meeting",
+  "event": "Mu2e meeting",
+  "place": "Fermilab, Batavia, IL, USA",
+  "title": "Radiative corrections to muon decay in orbit spectrum: endpoint region",
+  "url": null,
+  "link": null,
+  "in_cv": false,
+  "pages": 23,
+  "file": "talks/2015-mu2e-meeting.pdf",
+  "mb": 3.4,
+  "thumb": "assets/img/talks/2015-mu2e-meeting.webp",
+  "thumb_page": 19,
+  "thumb_w": 960,
+  "thumb_h": 720
+ },
+ {
   "year": 2014,
   "kind": "conference",
   "event": "Winter Nuclear &amp; Particle Physics Conference",
@@ -1037,7 +1099,14 @@
   "title": "Exotic muon decays",
   "url": null,
   "link": null,
-  "in_cv": true
+  "in_cv": true,
+  "pages": 14,
+  "file": "talks/2014-wnppc.pdf",
+  "mb": 0.8,
+  "thumb": "assets/img/talks/2014-wnppc.webp",
+  "thumb_page": 12,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2013,

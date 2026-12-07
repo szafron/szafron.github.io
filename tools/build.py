@@ -163,7 +163,7 @@ def talk_item(t):
                 f'<img src="{t["thumb"]}" alt="" loading="lazy" width="{t["thumb_w"]}" height="{t["thumb_h"]}"></span></a>')
     else:
         shot = '<span class="shot noslide"></span>'
-    label = "Seminar" if t["kind"] == "seminar" else "Conference"
+    label = {"seminar": "Seminar", "meeting": "Collaboration meeting"}.get(t["kind"], "Conference")
     if t.get("blackboard"):
         label += '</span><span class="pill">Blackboard talk'
     links = talk_links(t)
@@ -594,7 +594,7 @@ def build_talks():
     <div class="tabs" role="group" aria-label="Type of talk">
       <button class="tab" type="button" data-show="all" aria-pressed="true">All talks<span>{len(talks)}</span></button>
       <button class="tab" type="button" data-show="conference" aria-pressed="false">Conferences<span>{n_conf}</span></button>
-      <button class="tab" type="button" data-show="seminar" aria-pressed="false">Seminars<span>{len(talks) - n_conf}</span></button>
+      <button class="tab" type="button" data-show="seminar" aria-pressed="false">Seminars<span>{sum(1 for t in talks if t["kind"] == "seminar")}</span></button>
       <button class="tab" type="button" data-show="slides" aria-pressed="false">With slides<span>{n_slides}</span></button>
     </div>
     <input class="search" type="search" placeholder="Search titles, meetings, places" aria-label="Search talks">
