@@ -25,6 +25,8 @@ To add a talk, put the PDF in `talks/` and add an entry to `data/talks.json`. Th
 that represents it, for example `python3 tools/thumbnail.py talks/2025-higgs-2025.pdf 5` for page 5,
 and rebuild. The same command changes the slide shown for an existing talk.
 
+Talks given at a blackboard have a chalk drawing instead of a slide; `tools/blackboard/make.py` draws them.
+
 ## Credits
 
 Fonts: STIX Two Text and Hanken Grotesk, both under the SIL Open Font License.

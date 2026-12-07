@@ -155,12 +155,17 @@ def talk_links(t):
 
 def talk_item(t):
     kinds = [t["kind"]] + (["slides"] if t.get("file") else [])
-    if t.get("thumb"):
+    if t.get("blackboard"):
+        shot = (f'<span class="shot"><span class="slide"><img src="{t["thumb"]}" alt="" loading="lazy" '
+                f'width="{t["thumb_w"]}" height="{t["thumb_h"]}"></span></span>')
+    elif t.get("thumb"):
         shot = (f'<a class="shot" href="{t["file"]}#page={t.get("thumb_page", 1)}" tabindex="-1" aria-hidden="true"><span class="slide">'
                 f'<img src="{t["thumb"]}" alt="" loading="lazy" width="{t["thumb_w"]}" height="{t["thumb_h"]}"></span></a>')
     else:
         shot = '<span class="shot noslide"></span>'
     label = "Seminar" if t["kind"] == "seminar" else "Conference"
+    if t.get("blackboard"):
+        label += '</span><span class="pill">Blackboard talk'
     links = talk_links(t)
     return (f'<li class="talk" data-kind="{" ".join(kinds)}"><span class="y">{t["year"]}</span>{shot}<div>'
             f'<h3>{t["title"]}</h3>'
@@ -496,7 +501,7 @@ def authors_plain(p):
 # ---------------------------------------------------------------------- home
 def build_home():
     papers = [p for p in pubs if p["cat"] == "paper"][:5]
-    recent = [t for t in talks if t.get("thumb")][:3]
+    recent = [t for t in talks if t.get("file")][:3]
     hero = f"""<div class="wrap hero-body">
     <h1>{ME}</h1>
     <p class="lede">Precision calculations in quantum field theory, from atomic spectra to the highest collider energies.</p>

@@ -40,8 +40,12 @@
   "place": "Santa Barbara, CA, USA",
   "title": "Threshold Factorization and PDF Structure at Next-to-Leading Power",
   "url": "https://online.kitp.ucsb.edu/online/quarkgluon26/szafron/",
-  "link": "Video and slides",
-  "in_cv": true
+  "link": "Video",
+  "in_cv": true,
+  "thumb": "assets/img/talks/blackboard-2026-kitp-quark-gluon-matter.webp",
+  "thumb_w": 960,
+  "thumb_h": 600,
+  "blackboard": true
  },
  {
   "year": 2025,
@@ -153,7 +157,11 @@
   "title": "Next-to-leading power factorization for collider observables",
   "url": "https://www.esi.ac.at/events/t1501/",
   "link": "Event page",
-  "in_cv": true
+  "in_cv": true,
+  "thumb": "assets/img/talks/blackboard-2023-esi-vienna.webp",
+  "thumb_w": 960,
+  "thumb_h": 600,
+  "blackboard": true
  },
  {
   "year": 2023,
@@ -195,9 +203,16 @@
   "event": "SCET 2023",
   "place": "Lawrence Berkeley National Laboratory, USA",
   "title": "Refactorization in subleading B decay into photon",
-  "url": "https://indico.physics.lbl.gov/event/2384/contributions/7829/attachments/3859/5141/Szafron.pdf",
-  "link": "Slides at the host",
-  "in_cv": true
+  "url": null,
+  "link": null,
+  "in_cv": true,
+  "pages": 26,
+  "file": "talks/2023-scet-2023.pdf",
+  "mb": 1.5,
+  "thumb": "assets/img/talks/2023-scet-2023.webp",
+  "thumb_page": 9,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2023,
@@ -207,7 +222,14 @@
   "title": "The pursuit of precision in resummation for collider physics",
   "url": "https://www.anl.gov/event/the-pursuit-of-precision-in-resummation-for-collider-physics",
   "link": "Event page",
-  "in_cv": true
+  "in_cv": true,
+  "pages": 74,
+  "file": "talks/2023-argonne-seminar.pdf",
+  "mb": 10.5,
+  "thumb": "assets/img/talks/2023-argonne-seminar.webp",
+  "thumb_page": 54,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2023,
@@ -217,7 +239,14 @@
   "title": "Towards N3LL jet veto",
   "url": null,
   "link": null,
-  "in_cv": true
+  "in_cv": true,
+  "pages": 44,
+  "file": "talks/2023-tu-munich-seminar.pdf",
+  "mb": 6.1,
+  "thumb": "assets/img/talks/2023-tu-munich-seminar.webp",
+  "thumb_page": 14,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2023,
@@ -254,7 +283,11 @@
   "title": "Soft Theorem in Gravity from Soft-Collinear Effective Field Theory",
   "url": "https://www.ias.edu/sns/events/ias-physics-group-meeting-42",
   "link": "Event page",
-  "in_cv": true
+  "in_cv": true,
+  "thumb": "assets/img/talks/blackboard-2023-ias-seminar.webp",
+  "thumb_w": 960,
+  "thumb_h": 600,
+  "blackboard": true
  },
  {
   "year": 2023,
@@ -262,9 +295,16 @@
   "event": "Fermilab",
   "place": "Batavia, IL, USA",
   "title": "Resummation beyond leading power",
-  "url": "https://indico.fnal.gov/event/58506/attachments/166869/222417/Fermilab_Power_corrections.pdf",
-  "link": "Slides at the host",
-  "in_cv": true
+  "url": null,
+  "link": null,
+  "in_cv": true,
+  "pages": 54,
+  "file": "talks/2023-fermilab-seminar.pdf",
+  "mb": 16.3,
+  "thumb": "assets/img/talks/2023-fermilab-seminar.webp",
+  "thumb_page": 48,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2023,
@@ -274,7 +314,14 @@
   "title": "Phenomenology with inclusive cross sections at N3LO",
   "url": null,
   "link": null,
-  "in_cv": true
+  "in_cv": true,
+  "pages": 50,
+  "file": "talks/2023-lanl-seminar.pdf",
+  "mb": 10.3,
+  "thumb": "assets/img/talks/2023-lanl-seminar.webp",
+  "thumb_page": 23,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2023,
@@ -284,7 +331,14 @@
   "title": "Soft theorems in gravity from effective field theory",
   "url": null,
   "link": null,
-  "in_cv": true
+  "in_cv": true,
+  "pages": 54,
+  "file": "talks/2023-mit-seminar.pdf",
+  "mb": 2.4,
+  "thumb": "assets/img/talks/2023-mit-seminar.webp",
+  "thumb_page": 26,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2023,
@@ -661,7 +715,14 @@
   "title": "Power enhancement of QED corrections to leptonic decay of B<sub>q</sub> through power suppressed SCET interactions",
   "url": null,
   "link": null,
-  "in_cv": true
+  "in_cv": true,
+  "pages": 67,
+  "file": "talks/2019-university-of-siegen-seminar.pdf",
+  "mb": 13.5,
+  "thumb": "assets/img/talks/2019-university-of-siegen-seminar.webp",
+  "thumb_page": 58,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2018,
@@ -810,7 +871,14 @@
   "title": "New physics searches with muons",
   "url": null,
   "link": null,
-  "in_cv": true
+  "in_cv": true,
+  "pages": 43,
+  "file": "talks/2017-university-of-mainz-seminar.pdf",
+  "mb": 3.0,
+  "thumb": "assets/img/talks/2017-university-of-mainz-seminar.webp",
+  "thumb_page": 13,
+  "thumb_w": 960,
+  "thumb_h": 719
  },
  {
   "year": 2017,
@@ -820,7 +888,14 @@
   "title": "The most precise tests of the Standard Model",
   "url": "https://indico.ph.tum.de/event/3891/attachments/2388/2611/kolloquium-09-11-17.pdf",
   "link": "Announcement",
-  "in_cv": true
+  "in_cv": true,
+  "pages": 52,
+  "file": "talks/2017-mll-kolloquium.pdf",
+  "mb": 6.7,
+  "thumb": "assets/img/talks/2017-mll-kolloquium.webp",
+  "thumb_page": 26,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2016,
@@ -1041,16 +1116,9 @@
   "event": "Working Group on Radiative Corrections and MC Generators for Low Energies",
   "place": "Frascati, Italy",
   "title": "ρ–γ mixing and e<sup>+</sup>e<sup>−</sup> vs. τ spectral functions",
-  "url": null,
-  "link": null,
-  "in_cv": true,
-  "pages": 48,
-  "file": "talks/2011-radio-montecarlow-frascati.pdf",
-  "mb": 1.4,
-  "thumb": "assets/img/talks/2011-radio-montecarlow-frascati.webp",
-  "thumb_page": 23,
-  "thumb_w": 960,
-  "thumb_h": 720
+  "url": "https://agenda.infn.it/event/3313/contributions/45501/attachments/31967/37612/aasem_v2.pdf",
+  "link": "Slides at the host",
+  "in_cv": true
  },
  {
   "year": 2011,
@@ -1060,7 +1128,14 @@
   "title": "ρ–γ mixing and e<sup>+</sup>e<sup>−</sup> vs. τ spectral functions",
   "url": null,
   "link": null,
-  "in_cv": true
+  "in_cv": true,
+  "pages": 48,
+  "mb": 1.4,
+  "thumb_page": 23,
+  "thumb_w": 960,
+  "thumb_h": 720,
+  "file": "talks/2011-tu-dresden-seminar.pdf",
+  "thumb": "assets/img/talks/2011-tu-dresden-seminar.webp"
  },
  {
   "year": 2010,
