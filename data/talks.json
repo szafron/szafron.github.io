@@ -273,7 +273,14 @@
   "title": "Uncertainty of perturbative QCD predictions",
   "url": null,
   "link": null,
-  "in_cv": true
+  "in_cv": true,
+  "pages": 59,
+  "file": "talks/2023-university-of-manchester-seminar.pdf",
+  "mb": 9.6,
+  "thumb": "assets/img/talks/2023-university-of-manchester-seminar.webp",
+  "thumb_page": 29,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2023,
@@ -841,7 +848,14 @@
   "title": "Enhanced corrections in rare B-meson decays",
   "url": "https://m.fuw.edu.pl/event-reader/event6467.html",
   "link": "Event page",
-  "in_cv": true
+  "in_cv": true,
+  "pages": 58,
+  "file": "talks/2018-university-of-warsaw-seminar.pdf",
+  "mb": 0.7,
+  "thumb": "assets/img/talks/2018-university-of-warsaw-seminar.webp",
+  "thumb_page": 47,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2017,
@@ -1038,7 +1052,14 @@
   "title": "Muons at the intensity frontier",
   "url": null,
   "link": null,
-  "in_cv": true
+  "in_cv": true,
+  "pages": 25,
+  "file": "talks/2015-university-of-silesia-seminar.pdf",
+  "mb": 3.5,
+  "thumb": "assets/img/talks/2015-university-of-silesia-seminar.webp",
+  "thumb_page": 11,
+  "thumb_w": 960,
+  "thumb_h": 720
  },
  {
   "year": 2015,

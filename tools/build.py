@@ -550,9 +550,18 @@ def build_home():
          "Robert Szafron is a theoretical physicist at Brookhaven National Laboratory working on precision collider physics, effective field theory, QCD and QED.",
          body, hero=hero)
     # structured data for search engines
-    ld = {"@context": "https://schema.org", "@type": "Person", "name": ME, "url": SITE + "/", "jobTitle": "Physicist",
-          "affiliation": {"@type": "Organization", "name": "Brookhaven National Laboratory"},
-          "email": "mailto:" + EMAIL, "sameAs": [INSPIRE, ORCID, SCHOLAR, BNL]}
+    person = {"@type": "Person", "name": ME, "url": SITE + "/", "jobTitle": "Physicist",
+              "description": "Theoretical physicist in the High Energy Theory Group at Brookhaven National Laboratory, "
+                             "working on precision calculations in quantum field theory with effective field theories.",
+              "worksFor": {"@type": "Organization", "name": "Brookhaven National Laboratory", "url": "https://www.bnl.gov/"},
+              "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Silesia in Katowice"},
+              "knowsAbout": ["Theoretical particle physics", "Quantum field theory", "Effective field theory",
+                             "Soft-collinear effective theory", "Quantum chromodynamics", "Quantum electrodynamics",
+                             "Higgs boson physics", "Collider physics", "Flavor physics", "Muon physics",
+                             "Bound-state QED", "Factorization and resummation"],
+              "email": "mailto:" + EMAIL, "sameAs": [INSPIRE, ORCID, SCHOLAR, BNL]}
+    ld = {"@context": "https://schema.org", "@type": "ProfilePage", "url": SITE + "/",
+          "dateModified": datetime.date.today().isoformat(), "mainEntity": person}
     p = os.path.join(ROOT, "index.html")
     doc = open(p, encoding="utf-8").read().replace(
         "</head>", '<script type="application/ld+json">' + json.dumps(ld) + "</script>\n</head>", 1)
